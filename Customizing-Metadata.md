@@ -1,0 +1,2 @@
+#### **Customizing Metadata**
+**Custom Metadata Panel for Bridge** helps Admins and end users build, manage and share custom metadata forms for use in Bridge. The panel supports the following form types: Dates, Single- and Multi-value Text, Dropdown Menus, Constrained value fields (Tags), and a special form item to support AEM Tags. In addition, Admins and end users can focus the metadata experience via **Dependencies**, **Filters** and **Selection Groups**:
