@@ -1,5 +1,5 @@
 ## **Table of Contents**
-- [Overview](#Overview)
+- [Overview](https://github.com/adobe-dmeservices/custom-metadata/wiki/Overview)
 	* [Adobe Bridge](#Adobe-Bridge)
 	* [Metadata](#Metadata)
 	* [Customizing Metadata](#Customizing-Metadata)
