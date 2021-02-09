@@ -3,7 +3,7 @@
 	* [Adobe Bridge](https://github.com/adobe-dmeservices/custom-metadata/wiki/Adobe-Bridge)
 	* [Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata)
 	* [Customizing Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Customizing-Metadata)
-- [Installing Adobe Bridge](#Installing-Adobe-Bridge)
+- [Installing Adobe Bridge](https://github.com/adobe-dmeservices/custom-metadata/wiki/Installing-Adobe-Bridge)
 - [Adding the Custom Metadata Extension for Adobe Bridge](#Adding-the-Custom-Metadata-Extension-for-Adobe-Bridge)
 - [Accessing Bridge after Adding Extensions](#Accessing-Bridge-after-Adding-Extensions)
 - [Troubleshooting Common Issues](#Troubleshooting-Common-Installation-Issues)
