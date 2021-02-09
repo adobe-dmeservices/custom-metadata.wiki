@@ -2,7 +2,7 @@
 
 ## **Table of Contents**
 - [Overview](#Overview)
-	* [Adobe Bridge](#Adobe-Bridge)
+	* [Adobe Bridge](https://github.com/adobe-dmeservices/custom-metadata/wiki/Adobe-Bridge)
 	* [Metadata](#Metadata)
 	* [Customizing Metadata](#Customizing-Metadata)
 - [Installing Adobe Bridge](#Installing-Adobe-Bridge)
