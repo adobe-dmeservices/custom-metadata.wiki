@@ -14,6 +14,6 @@
 	* [Reverting Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Reverting-Changes)
 - [File Info Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/File-Info-Panel)
 - [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
-	* [Assigning Dependencies](#Assigning-Dependencies)
+	* [Assigning Dependencies](https://github.com/adobe-dmeservices/custom-metadata/wiki/Assigning-Dependencies)
 	* [Filtering Options](#Filtering-Options)
 	* [Managing Views](#Managing-Views)
