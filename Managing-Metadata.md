@@ -1,8 +1,8 @@
 ### **Managing Metadata**
 
-1.	When you select an image, the Custom Metadata Panel on the left-hand side of the screen should populate with several fields. These fields are alterable via the [View Editor](#Using-the-View-Editor) and can be used to define distinct data on a specified image. 
+1.	When you select an image, the Custom Metadata Panel on the left-hand side of the screen should populate with several fields. These fields are alterable via the [View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor) and can be used to define distinct data on a specified image. 
 
-	- ***Important Note:** While Bridge provides a set of predefined forms in the built-in Metadata Panel (seen on the right below), users can configure the Custom Metadata panel to consolidate metadata fields from several of the Bridge forms, or introduce completely new metadata schemas to Bridge. See the [View Editor](#Using-the-View-Editor) section for more details.*
+	- ***Important Note:** While Bridge provides a set of predefined forms in the built-in Metadata Panel (seen on the right below), users can configure the Custom Metadata panel to consolidate metadata fields from several of the Bridge forms, or introduce completely new metadata schemas to Bridge. See the [View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor) section for more details.*
 
 ![Managing Metadata](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Managing%20Metadata.jpg)
 
