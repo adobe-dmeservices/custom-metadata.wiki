@@ -7,7 +7,7 @@
 - [Adding the Custom Metadata Extension for Adobe Bridge](https://github.com/adobe-dmeservices/custom-metadata/wiki/Adding-the-Custom-Metadata-Extension-for-Adobe-Bridge)
 - [Accessing Bridge after Adding Extensions](https://github.com/adobe-dmeservices/custom-metadata/wiki/Accessing-Bridge-after-Adding-Extensions)
 - [Troubleshooting Common Issues](https://github.com/adobe-dmeservices/custom-metadata/wiki/Troubleshooting-Common-Installation-Issues)
-- [Using Bridge with the Custom Metadata Panel](#Using-Bridge-with-the-Custom-Metadata-Panel)
+- [Using Bridge with the Custom Metadata Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Bridge-with-the-Custom-Metadata-Panel)
 - [Managing Metadata](#Managing-Metadata)
 	* [Metadata Presets](#Metadata-Presets)
 	* [Managing Conflicting Metadata Values](#Managing-Conflicting-Metadata-Values)
