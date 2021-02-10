@@ -8,7 +8,7 @@
 - [Accessing Bridge after Adding Extensions](https://github.com/adobe-dmeservices/custom-metadata/wiki/Accessing-Bridge-after-Adding-Extensions)
 - [Troubleshooting Common Issues](https://github.com/adobe-dmeservices/custom-metadata/wiki/Troubleshooting-Common-Installation-Issues)
 - [Using Bridge with the Custom Metadata Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Bridge-with-the-Custom-Metadata-Panel)
-- [Managing Metadata](#Managing-Metadata)
+- [Managing Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Metadata#Using-the-View-Editor)
 	* [Metadata Presets](#Metadata-Presets)
 	* [Managing Conflicting Metadata Values](#Managing-Conflicting-Metadata-Values)
 	* [Reverting Changes](#Reverting-Changes)
