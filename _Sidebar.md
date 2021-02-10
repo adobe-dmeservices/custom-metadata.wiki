@@ -10,7 +10,7 @@
 - [Using Bridge with the Custom Metadata Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Bridge-with-the-Custom-Metadata-Panel)
 - [Managing Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Metadata#Using-the-View-Editor)
 	* [Metadata Presets](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Presets)
-	* [Managing Conflicting Metadata Values](#Managing-Conflicting-Metadata-Values)
+	* [Managing Conflicting Metadata Values](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Conflicting-Metadata-Values)
 	* [Reverting Changes](#Reverting-Changes)
 - [File Info Panel](#File-Info-Panel)
 - [Using the View Editor](#Using-the-View-Editor)
