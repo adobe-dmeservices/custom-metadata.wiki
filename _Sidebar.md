@@ -16,4 +16,4 @@
 - [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
 	* [Assigning Dependencies](https://github.com/adobe-dmeservices/custom-metadata/wiki/Assigning-Dependencies)
 	* [Filtering Options](https://github.com/adobe-dmeservices/custom-metadata/wiki/Filtering-Options)
-	* [Managing Views](#Managing-Views)
+	* [Managing Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Views)
