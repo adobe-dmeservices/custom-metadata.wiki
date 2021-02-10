@@ -1,14 +1,14 @@
 ### **Adding the Custom Metadata Extension for Adobe Bridge** 
 1.	In Adobe Bridge, click on the Window tab and then click on **Find Extensions on Exchange…** Alternatively, you can visit the [Adobe Exchange directly](https://exchange.adobe.com/creativecloud.bridge.html).
 
-![finding Extensions on Exchange](Images_CEP_%20Adobe%20Bridge%20User%20Guide/Finding%20Extensions%20on%20Exchange.jpg)
+![finding Extensions on Exchange](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Finding%20Extensions%20on%20Exchange.jpg)
 2.	Search for "Custom Metadata" or scroll down and click on **Custom Metadata Panel for Bridge**.
 
-![Accessing Custom Metadata Panel](Images_CEP_%20Adobe%20Bridge%20User%20Guide/Accessing%20Custom%20Metadata%20Panel.jpg)
+![Accessing Custom Metadata Panel](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Accessing%20Custom%20Metadata%20Panel.jpg)
 
 3.	Navigate to this page and click the "Free" button to install.
 
-![Installing Custom Metadata Panel](Images_CEP_%20Adobe%20Bridge%20User%20Guide/Installing%20Custom%20Metadata%20Panel.jpg)
+![Installing Custom Metadata Panel](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Installing%20Custom%20Metadata%20Panel.jpg)
 
 4.	Accept the License Agreement by clicking **Accept and Continue**.
 
