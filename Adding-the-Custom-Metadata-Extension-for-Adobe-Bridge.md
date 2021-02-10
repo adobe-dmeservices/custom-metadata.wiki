@@ -14,4 +14,4 @@
 
 5.	Creative Cloud will install the extension on your computer in a few moments. You will need to relaunch Bridge to see the extension.
 
-Using Exchange ensures that you always have the latest version of the Custom Metadata Panel installed. However, some Enterprise customers may need to download the extension outside of Exchange for managed deployment. See [Troubleshooting](#Troubleshooting-Common-Issues) below for further guidance.
+Using Exchange ensures that you always have the latest version of the Custom Metadata Panel installed. However, some Enterprise customers may need to download the extension outside of Exchange for managed deployment. See [Troubleshooting](https://github.com/adobe-dmeservices/custom-metadata/wiki/Troubleshooting-Common-Installation-Issues) below for further guidance.
