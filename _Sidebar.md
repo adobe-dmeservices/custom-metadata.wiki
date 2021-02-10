@@ -12,7 +12,7 @@
 	* [Metadata Presets](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Presets)
 	* [Managing Conflicting Metadata Values](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Conflicting-Metadata-Values)
 	* [Reverting Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Reverting-Changes)
-- [File Info Panel](#File-Info-Panel)
+- [File Info Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/File-Info-Panel)
 - [Using the View Editor](#Using-the-View-Editor)
 	* [Assigning Dependencies](#Assigning-Dependencies)
 	* [Filtering Options](#Filtering-Options)
