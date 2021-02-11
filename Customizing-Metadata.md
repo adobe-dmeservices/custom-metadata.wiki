@@ -5,4 +5,4 @@
 -	**Filters**
 	-	Filters reduce the possible options in one field based on the value of another field. This feature can be used as a form of information validation by narrowing the scope of options as a user moves through the form. For instance, after a user selects a pet type, the breed dropdown would remove options not related to the kind of pet.
 -	**Selection Groups**
-	-	Groups connect multiple options together in a multi-value field. Users choose one value that automatically selects other values that have been grouped together. For instance, in a dropdown which allows users to choose multiple US States, a dropdown called "New England" would automatically select "Maine, New Hampshire, Vermont, Massachusetts, Connecticut, Rhode Island"
+	-	Groups connect multiple options together in a multi-value field. Users choose one value that automatically selects other values that have been grouped together. For instance, in a dropdown which allows users to choose multiple US States, a dropdown value "New England" would automatically select "Maine, New Hampshire, Vermont, Massachusetts, Connecticut, Rhode Island"
