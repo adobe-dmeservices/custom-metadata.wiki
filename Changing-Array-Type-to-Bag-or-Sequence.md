@@ -6,4 +6,7 @@ This feature allows form designers to differentiate Bag and Sequence array types
     - Navigate to the Advanced tab
     - Designate Array Type as a Bag or a Sequence. (default is Bag)
     - Click Save
+
+(https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/BagorSequence.png)
+
     - End users can then rearrange the values in a multi-value property using the arrows that appear on the right hand side of the selected entry
