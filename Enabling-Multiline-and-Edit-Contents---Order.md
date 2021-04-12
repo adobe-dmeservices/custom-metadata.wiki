@@ -9,7 +9,6 @@ This feature is optional for the **Multiple Text** and **Text** fields. It allow
     - Click **Save**
 
          ![Enabling MultiLine](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Enabling%20MultiLine.png)
-
 - Once complete, your Metadata panel will have the following functionality.
     - Users can enter text on several lines within the same field.
     - Adding lines can be done by pressing Enter on your keyboard.
