@@ -15,6 +15,6 @@
 - [File Info Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/File-Info-Panel)
 - [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
 	* [Assigning Dependencies](https://github.com/adobe-dmeservices/custom-metadata/wiki/Assigning-Dependencies)
-        * [Changing Array Type to Bag or Sequence](https://github.com/adobe-dmeservices/custom-metadata/wiki/Changing-Array-Type-to-Bag-or-Sequence)
+	* [Changing Array Type to Bag or Sequence](https://github.com/adobe-dmeservices/custom-metadata/wiki/Changing-Array-Type-to-Bag-or-Sequence)
 	* [Filtering Options](https://github.com/adobe-dmeservices/custom-metadata/wiki/Filtering-Options)
 	* [Managing Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Views)
