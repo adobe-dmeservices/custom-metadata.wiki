@@ -12,6 +12,7 @@
 	* [Metadata Presets](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Presets)
 	* [Enabling Multiline and Edit Content/Order](https://github.com/adobe-dmeservices/custom-metadata/wiki/Enabling-Multiline-and-Edit-Contents---Order)
 	* [Managing Conflicting Metadata Values](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Conflicting-Metadata-Values)
+	* [Save or Discard Pending Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Save-and-Discard-Pending-Changes)
 	* [Reverting Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Reverting-Changes)
 - [File Info Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/File-Info-Panel)
 - [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
