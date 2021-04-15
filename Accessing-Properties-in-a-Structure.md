@@ -5,7 +5,7 @@ In many scenarios, Asset Managers leverage complex Structures in their metadata 
 3. Obtain a **Prefix** and a **Namespace** from the File Info
     1. This subject was covered in a previous section.
 4. Format the Property Name as: **[Parent Property Name]/[Prefix]:[Property Name]**
-    1. **Note: It is typical to use the same Prefix here as in step 3**
+    1. **Note: It is typical but not required to use the same Prefix here as in step 3**
 5. Click **Save**
 
      ![Implementing Structs](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Implementing%20Structs.png)
