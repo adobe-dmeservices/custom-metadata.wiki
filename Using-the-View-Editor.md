@@ -48,13 +48,13 @@
 		-	For AEM 6.3 and under, this can be found at `your_AEM_URL/etc/tags.tagtree.json`
 		-	For AEM 6.4+, this can be found at `your_AEM_URL/content/cq:tags.tagtree.json`
 		-	Copy and paste the JSON from your browser into the **Options** panel to configure the field options.
-		-	 Users will now have access to the same tags that are configured in AEM.
-		-	 You can optionally use **Dependencies** to set one or more fields that must have data before a user can enter data in this field. This field will be disabled until there is a value present in the field you specify in **Dependencies**.
+		-	Users will now have access to the same tags that are configured in AEM.
+		-	You can optionally use **Dependencies** to set one or more fields that must have data before a user can enter data in this field. This field will be disabled until there is a value present in the field you specify in **Dependencies**.
 		-	To configure, choose one or more fields from the **Dependencies** dropdown in the **Advanced** tab. The dropdown will display all currently defined fields, so you will need to define fields before you can use them as Dependencies for other fields.
 
 	-	**Date** fields alow users to select dates. The date picker will allow users to select a date and time from a calendar. It allows users to type values, and it will attempt to format the text as a date if necessary.
 		-	You can optionally use **Dependencies** to set one or more fields that must have data before a user can enter data in this field. This field will be disabled until there is a value present in the field you specify in **Dependencies**.
-		-	To configure, choose one or more fields from the **Dependencies** dropdown in the **Advanced** tab. The dropdown will display all currently defined fields, so you will need to define fields before you can use them as Dependencies for other fields.
+			-	To configure, choose one or more fields from the **Dependencies** dropdown in the **Advanced** tab. The dropdown will display all currently defined fields, so you will need to define fields before you can use them as Dependencies for other fields.
 
 	-	**Dropdown** fields allow users to select one value from a menu. 
 		-	You can configure the values in the **Options** tab.
@@ -108,7 +108,9 @@
 			```
 			
 	-	**Multi-Dropdown** fields allow users to select multiple value from a menu. It is functionally identical from a Dropdown, but it has an additional advanced configuration option: **Selection Groups**.
-		-	See **Dropdown** for details on basic configuration options and Dependencies.
+		-	While this field type expects pre-defined value from its option list, you can enable users to enter their own values outside of the option list. To enable this feature, enable **Allow User Defined Values** on the Basic tab.
+		-	See **Dropdown** for details on basic configuration options, Filter Options and Dependencies.
+		-	Multi-Dropdown will use a Bag by default to store entries. You can switch between **Bag** and **Seq** using the **Array Type** menu on the Advanced Tab.
 	
 			#### Selection Groups
 			You can use **Selection Groups** to connect one or more items together to make bulk selection easier. Selection Groups are defined by the `group` key, and they require an array. When a user selects an item, all items whose `group` matches the selected item's `value` will also be selected. Selection Groups are common when certain values are usually selected together, such as product families or related items.
@@ -180,22 +182,37 @@
             ]
 			```
 
--	**Text** fields provide a single free-form text entry for a property. 
-	-	Any text can be included, and there are no configuration options.
+	-	**Text** fields provide a single free-form text entry for a property. 
+		-	Any text can be included.
+		-	The form field can display as a single line or multi line field. For multi line, enable the **Multi Line** option in the Advanced tab.
+		-	Language Alternatives are supported.
+			-	To use Language Alternatives, enable **Language Alternative** in the Advanced Tab.
+			-	By default, this option will target the Default Language Alternative. You can select one or more specific languages in the Language Alternative(s) option. Single click on an option to enable it, and click on it again to disable it.
+			-	Custom Metadata will assume the first choice above is the default Language Alternative. You can change it by choosing a different default Language Alternative in the **Default Language Alternative** dropdown. You can select only one default option.
+		-	You can set one or more **Dependencies**. 
+			-	Dependencies are fields that must contain data before this field will allow data entry.
+			-	To enable Dependencies, choose one or more fields from the Dependencies dropdown on the Advanced Tab.
 
--	**Multiple Text** fields allow users to create multiple free-form text entries for a property.
-	-	These entries will be included in a bag in the XMP for the designated property.
-	-	Any text can be included, and there are no configuration options.
 
--	**Section Divider** is used to separate metadata into logical blocks in your form. 
-	-	Dividers only require a Display Name, which will be used as the divider message.
+	-	**Multiple Text** fields allow users to create multiple free-form text entries for a property.
+		-	Any text can be included in any specific entry.
+		-	By default, these entries will be included in a bag in the XMP for the designated property.
+			-	To change the array type, select **Seq** or **Bag** from the **Array Type** menu on the Advanced Tab.
+		-	The form field can display as a single line or multi line field. For multi line, enable the **Multi Line** option in the Advanced tab.
+		-	You can set one or more **Dependencies**. 
+			-	Dependencies are fields that must contain data before this field will allow data entry.
+			-	To enable Dependencies, choose one or more fields from the Dependencies dropdown on the Advanced Tab.
 
--	**Tags** fields let you constrain the values of a property while allowing entry of multiple values. This is commonly used in keywords-like scenarios where you want to limit what tags a user can apply. Tags fields will auto-complete when a user starts typing values. Tags only accepts arrays of text as its Option.
-	-	Similar to a dropdown, you configure the tag values in the **Options** tab.
-	-	Tags do not support `label`, `parent` or `group`. For example, the following options will constrain the field to the three possible values `dog`, `cat` and `bird`. 
-	```javascript 
-			["dog", "cat", "bird"]
-	```
+	-	**Section Divider** is used to separate metadata into logical blocks in your form. 
+		-	Dividers only require a Display Name, which will be used as the divider message.
+
+	-	**Tags** fields let you constrain the values of a property while allowing entry of multiple values. This is commonly used in keywords-like scenarios where you want to limit what tags a user can apply. Tags fields will auto-complete when a user starts typing values. Tags only accepts arrays of text as its Option.
+		-	Similar to a dropdown, you configure the tag values in the **Options** tab.
+		-	While this field type expects pre-defined value from its option list, you can enable users to enter their own values outside of the option list. To enable this feature, enable **Allow User Defined Values** on the Basic tab.
+		-	Tags do not support `label`, `parent` or `group`. For example, the following options will constrain the field to the three possible values `dog`, `cat` and `bird`. 
+			```javascript 
+					["dog", "cat", "bird"]
+			```
 
 6.	As noted above, all field types (except for Section Divider) will require a user to enter metadata namespace details. Here are some helpful tips for identifying common metadata namespace details using File Info:
 	-	You can find the XMP namespace and prefix in the Raw Data panel. At the top of the Raw Data, there is a list of all of the namespaces defined in the file. These will start with the tag xmlns: and will follow the pattern xmlns:`prefix`="`namespaceURI`"
