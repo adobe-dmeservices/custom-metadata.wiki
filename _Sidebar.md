@@ -24,3 +24,4 @@
 	* [Filtering Options](https://github.com/adobe-dmeservices/custom-metadata/wiki/Filtering-Options)
 	* [Managing Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Views)
 	* [Accessing Properties in a Structure](https://github.com/adobe-dmeservices/custom-metadata/wiki/Accessing-Properties-in-a-Structure)
+- [What's New Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
