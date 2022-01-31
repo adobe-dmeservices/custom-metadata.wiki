@@ -18,6 +18,7 @@
 	* [Save or Discard Pending Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Save-and-Discard-Pending-Changes)
 	* [Reverting Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Reverting-Changes)
 - [File Info Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/File-Info-Panel)
+- [What's New Window](https://github.com/adobe-dmeservices/custom-metadata/wiki/What's-New-Window)
 - [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
 	* [Assigning Dependencies](https://github.com/adobe-dmeservices/custom-metadata/wiki/Assigning-Dependencies)
 	* [Changing Array Type to Bag or Sequence](https://github.com/adobe-dmeservices/custom-metadata/wiki/Changing-Array-Type-to-Bag-or-Sequence)
