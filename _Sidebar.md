@@ -25,4 +25,4 @@
 	* [Filtering Options](https://github.com/adobe-dmeservices/custom-metadata/wiki/Filtering-Options)
 	* [Managing Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Views)
 	* [Accessing Properties in a Structure](https://github.com/adobe-dmeservices/custom-metadata/wiki/Accessing-Properties-in-a-Structure)
-	* [Metadata Definitions]
+- [Metadata Definitions][https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Definitions]
