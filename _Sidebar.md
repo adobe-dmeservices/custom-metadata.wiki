@@ -9,6 +9,7 @@
 - [Troubleshooting Common Issues](https://github.com/adobe-dmeservices/custom-metadata/wiki/Troubleshooting-Common-Installation-Issues)
 - [Using Bridge with the Custom Metadata Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Bridge-with-the-Custom-Metadata-Panel)
 - [Custom Metadata Panel for Photoshop and Illustrator](https://github.com/adobe-dmeservices/custom-metadata/wiki/Custom-Metadata-Panel-for-Photoshop-and-Illustrator)
+- [Custom Metadata Panel for Premiere Pro](https://github.com/adobe-dmeservices/custom-metadata/wiki/Custom-Metadata-Panel-in-Premiere-Pro)
 - [Managing Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Metadata#Using-the-View-Editor)
 	* [Metadata Presets](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Presets)
 	* [Enabling Multiline and Edit Content/Order](https://github.com/adobe-dmeservices/custom-metadata/wiki/Enabling-Multiline-and-Edit-Contents---Order)
