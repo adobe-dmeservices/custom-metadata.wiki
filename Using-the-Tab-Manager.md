@@ -1,5 +1,5 @@
 ### **Using the Tab Manager**
-1. Metadata Views can be organized into **tabs**. Each tab has a corresponding View, defined by a View JSON file. To open the Tab Manager, navigate to Preferences and click on the Tab Management button. The Tab Manager will open in a new window.
+1. Metadata Views can be organized into **tabs**. Each tab has a corresponding View, defined by a View JSON file. To open the **Tab Manager**, navigate to **Preferences** and click on the **Tab Management** button. The Tab Manager will open in a new window.
 ![Screenshot_6_23_23__2_38_PM](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/f2d7cb39-a177-4952-91c0-d9c1f8b5125d)
 
 2. Click **(+ Add Tab)** to add a new Tab. You can also edit an existing Tab by clicking on its pencil icon.
