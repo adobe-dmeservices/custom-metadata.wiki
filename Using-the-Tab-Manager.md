@@ -14,3 +14,8 @@
 	
 	***Important note:** URL-based Views may not be editied directly using the View Editor. It is possible to save the JSON locally, and then edit it.*
 
+6. You can delete Tabs by selecting one or more Tabs, and then clicking on the red **Delete Selected** button.
+
+7. You can reorder tabs by selecting one or more Tabs, and then dragging them up and down.
+
+8. When you are done adding, editing, reordering or deleting Tabs, click **Save**. This will close the Tab Manager. You will need to click **Done**.
