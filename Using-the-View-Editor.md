@@ -1,6 +1,6 @@
 ### **Using the View Editor**
 
-1.	Metadata forms are called **Views**. Views are JSON files that can be edited manually or by using the **View Editor**. The Custom Metadata Panel for Bridge ships with an example View that includes all of the available form elements. It references some common metadata schemas and a custom metadata schema for a fictional Pet Rescue organization. You will likely want to adjust the View or create your own from scratch.
+1.	Metadata forms are called **Views**. Views are JSON files that can be edited manually or by using the **View Editor**. The Custom Metadata Panel ships with an example View that includes many of the available form elements. It references some common metadata schemas and a custom metadata schema for a fictional Pet Rescue organization. You will likely want to adjust the View or create your own from scratch.
 
 	The Custom Metadata Panel supports local and remote Views. To access the Settings, deselect all files in your Bridge window and then click the gear icon to open the Settings panel. You can also choose **Settings** from the flyout menu. 
 
