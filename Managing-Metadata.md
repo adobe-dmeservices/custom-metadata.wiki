@@ -11,14 +11,27 @@
 	The following form field types are supported:
 	-	**Text (single- and multi- value)**
 		-	Text fields allow users to enter freeform text.
-	-	**Date**
+		-	Multi-Text fields allow users to create a list of values, which can be stored as ordered or unordered lists. The default is unordered lists.
+	-	**Date (single- and multi-value)**
 		-	Date fields include a date and time picker. Users can enter date and time as freeform text as well. The form will attempt to conform the freeform text to a date formatted value. Users can use relative terms such as "yesterday" and "three weeks from now," as well as "2 days ago" and "45 min from now." If the field needs to adjust the formatting, it will highlight the value in a red border, alerting the user that it has made a formatting change. When the user submits the change, the form will include a warning indicator that it has changed the formatting. The next time you view the file, the formatting will be correct.
-	-	**Dropdown  (single- and multi-value)**
+		-	Multi-Date fields allow users to enter multiple dates, which will be stored as an ordered list. You can also store values in an unordered list.
+	-	**Dropdown (single- and multi-value)**
 		-	Dropdown fields have a defined set of values. Users choose values from a dropdown menu. The form allows you to include friendly text as well as the specific value, so that users can more easily locate choices. Dropdown fields allow users to type in the field, which will reduce the choices to matching values. Users can navigate the dropdown with their arrow keys, and then hit **Enter** or **Return** when they arrive at their choice.
+		-	Multi-Dropdown fields allow users to select one or more of the predefined values, which can be stored as ordered or unordered lists. The default is unordered lists.
+	-	**Checkbox and Checkbox Groups**
+		-	Checkbox fields have checked and unchecked states corresponding to two possible values. Additionally, Checkbox fields will show a dash (-) if there is no defined value, and will turn red if the set value is not one of the two defined values.
+		-	Checkbox Groups allow users to choose one or more values from a set of predefined values. Checkboxes in Checkbox groups do not have an unchecked value. The values are stored in a list, which can be ordered or unordered. The default is unordered. Checkbox Groups can appear vertically or horizontally.
+	-	**Switch and Switch Groups**
+		-	Switch fields have checked and unchecked states corresponding to two possible values. Additionally, Switch fields will turn red if the set value is not one of the two defined values.
+		-	Switch Groups allow users to choose one or more values from a set of predefined values. Switches in Switch groups do not have an unchecked value. The values are stored in a list, which can be ordered or unordered. The default is unordered. Switch Groups can appear vertically or horizontally.
+	-	**Radio Groups**
+		-	Radio Groups allow users to select one from many predefined values. Radio Groups can appear vertically or horizontally.
 	-	**Constrained value fields (Tags)**
 		-	Tags are similar to text fields, however their values are constrained to specific values. Users can type in the field and all matching predefined values will appear below the field, similar to a dropdown. Users can see all available tags by typing and deleting everything in the field. Users can apply multiple tags to a file.
 	-	**AEM Tags**
 		-	AEM Tags is a special kind of tag. Adobe Experience Manager (AEM) includes a hierarchical tagging architecture for assets, and this form mirrors its functionality. Admins must configure it using specially formatted JSON that is available to them in their AEM instance. Users can navigate the hierarchy of tags and select one or more tags. Users can also type to filter available tags. Once applied, these tags will appear in the Tags field of the Metadata Detail page for the asset, once the asset is ingested into AEM.
+	-	**Dividers and Subsection Dividers**
+		-	Dividers offer a way to separate forms into sections. Dividers appear with a large font and rule below the text. Subsection Dividers are smaller and do not have a rule.
 
 3.	You can now edit the values in the form. As you make changes, the form will highlight those changes with green borders or green checkmarks. When you are satisfied with the changes that you have made to the file's metadata, click **Save Changes**. If you have made changes and then are dissatisfied with these changes, then you can click **Revert**. This changes the metadata back to the previous save state.
 	- ***Important Note:** If you deselect your file or select another file, the Custom Metadata panel will warn you and ask if you want to commit your changes before changing the selection.*
