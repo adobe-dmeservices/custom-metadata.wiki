@@ -1,46 +1,31 @@
 ### **Using the View Editor**
 
-1.	Metadata forms are called **Views**. Views are JSON files that can be edited manually or by using the **View Editor**. The Custom Metadata Panel ships with an example View that includes many of the available form elements. It references some common metadata schemas and a custom metadata schema for a fictional Pet Rescue organization. You will likely want to adjust the View or create your own from scratch.
+1.	Metadata forms are called **Views**. Views are JSON files that can be edited manually or by using the **View Editor**. The Custom Metadata Panel ships with an example View that includes many of the available form elements. It references some common metadata schemas and a custom metadata schema for a fictional Pet Rescue organization. You will likely want to adjust the View or create your own from scratch. There are also several additional Views available as starting points, which highlight common Namespaces and their properties. 
 
-	The Custom Metadata Panel supports local and remote Views. To access the Settings, deselect all files in your Bridge window and then click the gear icon to open the Settings panel. You can also choose **Settings** from the flyout menu. 
-
-	![Accessing View Editor](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Accessing%20Configurator.jpg)
-
-	You can import Views from a URL using the **Network Location** field. If you use URL, then you may need to provide access credentials, based on your server settings. We recommend that View JSON be publicly available to your users to avoid any access issues. Using URL-based View definition makes it easy for an administrator to centrally manage a View for a workgroup. 
+2.	You can access the View Editor from **Settings.** You can then edit a specific View by choosing it from the View Editor menu, or you can use the Tab Manager to edit a View for a specific Tab.
 	
-	***Important note:** URL-based Views may not be editied directly using the View Editor. It is possible to save the JSON locally, and then edit it.*
-	
-	You can also by dragging and dropping a View onto your Settings panel. You can use a server-based file location, so long as you have read access to the server folder. It is common for an Asset Manager to create one or more Views and share them with their content creators, who can drop them onto the Settings panel as needed. You can see the path to the current View at the bottom of the Settings screen.
+	![Choosing a View from the list of predefined Views](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/3f4ee25c-f42d-4203-bd6f-72026c8ada6e)
 
-	![Metadata View Location](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/PathToViewDefinition.png)
-
-	Once you load a new View, either by Network location or by drag and drop, you will need to save the View location and reload the panel. Click **Save JSON Location** to save your new View. Click **Done** to exit Settings and load the View.
-
-	![Save JSON Location](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/saveJSONLocation.png)
-
-
-2.	To open the View Editor, click **Open View Editor**. 
-
-	![Accessing View Editor 2](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Accessing%20Configurator%202.jpg)
+	![Edit a preexisting View for a specific Tab](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/2ef90a59-ba3b-4bd4-847f-d8137463b04b)
 
 3.	This opens the **View Editor** Panel. Once here, you can add metadata fields and/or edit existing metadata fields. 
 	-	To create a new metadata field, click **Add Metadata**.
 	-	To access existing metadata fields, click the **pencil icon** next to the applicable metadata field.
-
-	![Accessing Metadata Fields](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Accessing%20Metadata%20Fields.jpg)
+	
+	![How to edit a field's details](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/51bc98e2-2c1c-485a-a5f2-1d679a8558d1)
 
 4.	Once you edit or create a new metadata field, you will be presented with a pop-up like the one below. You must enter values on the Basic tab before you can enter values in other tabs. *Note: some common metadata properties have specific structures. Be sure you know what kind of data your desired property will accept before making a field with the Custom Metadata Panel.* 
 	-	On the **Basic** tab, you can must enter the following properties for each Field:
 		-	**Field Type** Choose from one of the options described in detail below
 		-	**Display Name** The name of the field you want to display in the View when a user selects a file
-		-	**XMP prefix** The short name for the XMP namespace in which your property resides. For instance, the **Dublin Core** namespace has an XMP prefix of `dc`.
-		-	**XMP namspace** The URI that points to the XMP namespace definition in which your property resides. For instance, the  **Dublin Core** namespace has an XMP Namespace URI of `http://purl.org/dc/elements/1.1/`
+		-	**XMP prefix** The short name for the XMP namespace in which your property resides. For instance, the **Dublin Core** namespace has an XMP prefix of `dc`. When you type, Custom Metadata will pre-fill with prefixes from common namespaces. When you select one from list, the corresponding namespace details will populate in the **XMP namespace** field
+		-	**XMP namspace** The URI that points to the XMP namespace definition in which your property resides. For instance, the  **Dublin Core** namespace has an XMP Namespace URI of `http://purl.org/dc/elements/1.1/` When you type, Custom Metadata will pre-fill with URIs from common namespaces. When you select one from list, the corresponding prefix will populate in the **XMP prefix** field
 		-	**XMP property name** The name of the specific metadata property to which you want to write the value of this field. For instance, within the Dublin Core namespace, the property `subject` is used for the Keywords that have been applied to an asset by Creative Cloud applications.
 		-	**Read Only** You can set a field as read only. This will prevent users from entering data into this field.
 
 	-	Other tabs may appear, based on the field type. Specific options for each field type are outlined below.
 
-	![Managing Metadata Fields](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Managing%20Metadata%20Fields.jpg) 
+	![Managing Field details](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/be5dde79-36a3-404f-9011-7cf6feeffa37)	 
 
 5.	In the **Field Type** Dropdown, a user can select the type of metadata field they would like to create. A user can choose one of the following Field Types:
 	-	**AEM Tags** is a special case. We have pre-filled the properties for you on the Basic tab. After configuration, your tags will be available for entry in the panel. 
