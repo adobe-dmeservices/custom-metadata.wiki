@@ -1,5 +1,5 @@
 ### **Adding the Custom Metadata Panel** 
-1.	In Adobe Bridge, Photoshop or Illustrator, click on the Window tab and then click on **Find Extensions on Exchange…** Alternatively, you can visit the [Adobe Exchange directly](https://exchange.adobe.com/creativecloud.bridge.html).
+1.	In Adobe Bridge, Photoshop, Illustrator, or Premiere Pro, click on the Window tab and then click on **Find Extensions on Exchange…** Alternatively, you can visit the [Adobe Exchange directly](https://exchange.adobe.com/creativecloud.bridge.html).
 
 ![finding Extensions on Exchange](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Finding%20Extensions%20on%20Exchange.jpg)
 
