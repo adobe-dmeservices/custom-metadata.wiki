@@ -25,6 +25,6 @@
 	* [Assigning Dependencies](https://github.com/adobe-dmeservices/custom-metadata/wiki/Assigning-Dependencies)
 	* [Changing Array Type to Bag or Sequence](https://github.com/adobe-dmeservices/custom-metadata/wiki/Changing-Array-Type-to-Bag-or-Sequence)
 	* [Filtering Options](https://github.com/adobe-dmeservices/custom-metadata/wiki/Filtering-Options)
-	* [Managing Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Views)
+	* [Exporting Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Views)
 	* [Accessing Properties in a Structure](https://github.com/adobe-dmeservices/custom-metadata/wiki/Accessing-Properties-in-a-Structure)
 - [Metadata Definitions](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Definitions)
