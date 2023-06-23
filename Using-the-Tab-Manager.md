@@ -10,4 +10,7 @@
 
 4. If you choose **Local**, you can then either drag and drop an existing JSON file onto the Tab Manager, or create a new one. To create a new View, click **Create New**. This will open the View Editor. When you are finished creating a new View, Save the View and close the window.
 
-5. If you choose **Network**, enter a URL that resolves to a View JSON file. This feature allows a DAM manager to manage Views for a workgroup. When the DAM manager updates the View, everyone in the workgroup gets the updated View when they next launch their Creative Cloud applications.
+5. If you choose **Network**, enter a URL that resolves to a View JSON file. You may need to provide access credentials, based on your server settings. We recommend that View JSON be publicly available to your users to avoid any access issues. Using URL-based View definition makes it easy for an administrator to centrally manage a View for a workgroup. When the administrator updates the View, everyone in the workgroup gets the updated View when they next launch their Creative Cloud applications.
+	
+	***Important note:** URL-based Views may not be editied directly using the View Editor. It is possible to save the JSON locally, and then edit it.*
+
