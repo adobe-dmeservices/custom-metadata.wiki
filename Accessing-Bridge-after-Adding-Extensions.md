@@ -5,4 +5,3 @@
 
 2.	When complete, the following new items should appear in Window>Extensions…:
 	-	Custom Metadata Panel
-	-	Custom Metadata Panel – View Editor
