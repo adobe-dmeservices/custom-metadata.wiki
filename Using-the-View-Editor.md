@@ -82,7 +82,8 @@
 
 	#### Checkbox Groups ####
     -	**Checkbox Group** fields allow users to select one of many predefined values.
-     -	You can configure the values in the **Options** tab. Options must be defined as an array, each entry containing an object with a "label" and a "value". The selected value will be written to XMP. In the example below, if a user chooses option "Two," then "2" will be written to XMP. If the user chooses options "Two" and "Three," then "2" and "3" will be added to the bag in XMP.
+     -	You can configure the values in the **Options** tab. 
+	 -	Options must be defined as an array, each entry containing an object with a "label" and a "value". The selected value will be written to XMP. In the example below, if a user chooses option "Two," then "2" will be written to XMP. If the user chooses options "Two" and "Three," then "2" and "3" will be added to the bag in XMP.
     	```javascript
 		[
   			{
@@ -239,6 +240,34 @@
     		}
     	]
     	```
+	#### Radio Groups ####
+	-	**Radio Group** fields allow users to select one of several predefined values.
+	-	Radio Groups can appear horizontally or vertically.
+	-	You can configure the values in the **Options** tab. 
+	-	Options must be defined as an array, each entry containing an object with a "label" and a "value". The selected value will be written to XMP. In the example below, if a user chooses option "Two," then "2" will be written to XMP.
+		```javascript
+		[
+  			{
+   				"label": "One",
+   				"value": "1"
+  			},
+  			{
+    			"label": "Two",
+    			"value": "2"
+  			},
+  			{
+    			"label": "Three",
+    			"value": "3"
+  			}
+		]
+		```
+
+		Know that the user must take action in order for a value to be written to XMP.
+		
+		#### Dependencies ####
+		You can optionally use **Dependencies** to set one or more fields that must have data before a user can enter data in this field. This field will be disabled until there is a value present in the field you specify in **Dependencies**.
+    	-	To configure, choose one or more fields from the **Dependencies** dropdown in the **Advanced** tab. The dropdown will display all currently defined fields, so you will need to define fields before you can use them as Dependencies for other fields.
+
 	#### Switch Fields ####
     -	**Switch** fields allow users to select one of two predefined values.
 	-	You can set the display orientation of the Switch Group to horzontal or vertical.
