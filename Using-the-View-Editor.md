@@ -61,14 +61,14 @@
     	```javascript
 		{
 			"checked": "True",
-            "unchecked": "False"
+			"unchecked": "False"
 		}
 		```
 		In the next example, when a user checks the box, the value "Red" will be written to XMP. When the user unchecks the box, the value will be removed from XMP.
 		```javascript
 		{
 			"checked": "Red",
-            "unchecked": ""
+			 "unchecked": ""
 		}
 		```
 
