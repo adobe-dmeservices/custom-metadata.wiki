@@ -1,6 +1,6 @@
 We have compiled a list of useful metadata property definitions. It includes namespace, prefix, and property name. In the case of complex metadata properties, it also includes the parent path.
 
-We have also included Premiere Pro specific metadata properties. These sre members of the following namespaces:
+We have also included Premiere Pro specific metadata properties. These are members of the following namespaces:
 * http://ns.adobe.com/premierePrivateFileProperties/1.0/
 * http://ns.adobe.com/premierePrivateProjectMetaData/1.0/
 
