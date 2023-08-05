@@ -50,6 +50,7 @@ http://ns.adobe.com/jp2k/1.0/ | jp2k
 http://ns.adobe.com/xmp/note/ | xmpNote
 http://ns.adobe.com/StockPhoto/1.0/ | AdobeStockPhoto
 http://www.w3.org/1999/02/22-rdf-syntax-ns# | rdf
+http://www.communicatingastronomy.org/avm/1.0/ | avm
 http://ns.adobe.com/premierePrivateFileProperties/1.0/ | Private to Premiere Clips
 http://ns.adobe.com/premierePrivateProjectMetaData/1.0/ |  Private to Premiere Clips
 
