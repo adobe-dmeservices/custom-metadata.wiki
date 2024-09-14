@@ -5,16 +5,18 @@ The Custom Metadata Panel provides Enterprises and individuals with a way to foc
 
 The panel is completely customizable and helps end users and DAM managers tune their metadata view for maximum accuracy and efficiency. With many form field types and available metadata presets, it expands the metadata capabilities of Creative Cloud Desktop applications without using XML or special coding.
 Form fields include:
-* Text
-* Multiple Text
+* Text and Multiple Text
+* Language Alternatives for Text Fields
+* Numbers and Multiple Numbers
 * Tags (like Keywords)
 * Dropdown
 * Multi-select Dropdown
-* Date Picker
-* Multi-Date
+* Date and Multi-Date
 * Checkbox and Checkbox Group
 * Switch and Switch Group
 * Radio Buttons
+* URL fields that link to external web sites
+* Complex structures
 * AEM Tags (special case just for Adobe Experience Manager)
 
 Other features include a read-only entries, section dividers, a built-in form editor, form definition file import and export, and the ability to use a URL as the location for the form. This last feature is ideal for Enterprise or group applications, where a DAM Manager posts the form to a common location and all users get the latest and greatest.
