@@ -13,7 +13,6 @@
 - [Managing Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Metadata#Using-the-View-Editor)
 	* [Metadata Presets](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Presets)
 	* [Managing Conflicting Metadata Values](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Conflicting-Metadata-Values)
-	* [Save and Discard Buttons are Pinned](https://github.com/adobe-dmeservices/custom-metadata/wiki/Save-and-Discard-Buttons-are-Pinned)
 	* [Save or Discard Pending Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Save-and-Discard-Pending-Changes)
 	* [Reverting Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Reverting-Changes)
 - [File Info Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/File-Info-Panel)
