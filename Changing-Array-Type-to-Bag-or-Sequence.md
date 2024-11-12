@@ -11,5 +11,5 @@ You can choose Bag or Sequence array types for these field types: Multiple Dropd
   - Click **Save**
   - Close the View Editor
   - Click **Done** to reload Custom Metadata\
-  ![Changing Array Type to Bag or Sequence](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/BagorSequence.png)
+  ![Changing Array Type to Bag or Sequence](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/BagorSequence.png)
   - Users can then rearrange the values in a multi-value property using the arrows that appear on the right hand side of the selected entry

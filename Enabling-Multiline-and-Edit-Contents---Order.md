@@ -9,7 +9,7 @@ This feature is optional for the **Text** and **Multiple Text** fields. It allow
     - Navigate to the **Advanced** tab
     - Click the switch to enable Multiple Lines
     - Click **Save**\
-         ![Enabling MultiLine](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Enabling%20MultiLine.png)
+         ![Enabling MultiLine](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Enabling%20MultiLine.png)
     - Close the View Editor
     - Click **Done**
 - Now, the Text or Multi-Text field will allow the following:
@@ -18,4 +18,4 @@ This feature is optional for the **Text** and **Multiple Text** fields. It allow
     - When a multitext field is active, users can change the order of text fields by using the up and down arrows on the right side of each text field.
     - Users can delete an entry by clicking the garbage can icon.
 
-         ![Editing Multi Line](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Editing%20Multi%20Line.png)
+         ![Editing Multi Line](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Editing%20Multi%20Line.png)

@@ -17,8 +17,8 @@ In order to display and edit values from properties in a Structure, following fo
 ***We recommend using the Structure property if you need to display items in a Structure array***
 5. Click **Save**
 
-     ![Implementing Structs](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Implementing%20Structs.png)
+     ![Implementing Structs](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Implementing%20Structs.png)
 
 6. Custom Metadata Panel will now write the following in XMP. This can be seen in the File Info.
 
-     ![Code for Structs](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Code%20for%20Structs.png)
+     ![Code for Structs](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Code%20for%20Structs.png)

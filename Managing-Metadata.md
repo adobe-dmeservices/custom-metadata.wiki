@@ -4,7 +4,7 @@
 
 	- ***Important Note:** While Bridge provides a set of predefined forms in the built-in Metadata Panel (seen on the right below), users can configure the Custom Metadata panel to consolidate metadata fields from several of the Bridge forms, or introduce completely new metadata schemas to Bridge. See the [View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor) section for more details.*
 
-![Managing Metadata](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Managing%20Metadata.jpg)
+![Managing Metadata](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Managing%20Metadata.jpg)
 
 2.	Users view, modify and enter new metadata via these fields. Based on the View settings, certain fields may be read only. Others may be required before a user can submit changes. Others may require data be present in another field in order for them to activate. There are many options, which are covered in the [View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor) section below.
 
@@ -38,4 +38,4 @@
 
 4.	To validate changes or to view the entire XMP metadata record for a file, you can right click on an image and choose **File Info…**. You can also select the file and choose **File>File Info…** or use the keyboard shortcut **cmd/ctrl - i**.
 
-	![File Info](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/File%20Info.jpg)
+	![File Info](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/File%20Info.jpg)

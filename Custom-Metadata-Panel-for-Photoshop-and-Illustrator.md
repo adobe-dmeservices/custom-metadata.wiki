@@ -5,10 +5,10 @@ The panel allows users to select a Metadata View, which is a form they can creat
 
 **Custom Metadata Panel in Adobe Photoshop:**
 
-![Custom Metadata Panel in Photoshop](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Custom%20Metadata%20Panel%20in%20Photoshop.png)
+![Custom Metadata Panel in Photoshop](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Custom%20Metadata%20Panel%20in%20Photoshop.png)
 
 **Custom Metadata Panel in Adobe Illustrator:**
 
-![Custom Metadata Panel in Illustrator](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Custom%20metadata%20Panel%20in%20Illustrator.png)
+![Custom Metadata Panel in Illustrator](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Custom%20metadata%20Panel%20in%20Illustrator.png)
 
 \* *Photoshop users with Apple Silicon must enable Rosetta 2 to use Custom Metadata.*

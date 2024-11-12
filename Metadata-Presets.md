@@ -9,7 +9,7 @@ The Preset Menu items may have a warning symbol. If so, the View has none of the
 
 1. To create a Metadata Preset, select an asset, then type a name for the Preset in the Metadata Preset field at the bottom of the panel. Once finished, click the **+** button to add your Preset to the list.\
 ***Note: If a preset exists with that name, you must delete it before you can save it again.***\
-![New Metadata Preset](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/New_Metadata_Preset.png)
+![New Metadata Preset](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/New_Metadata_Preset.png)
 
 2. To apply a Metadata Preset, select one or more assets and choose a Preset from the Metadata Preset Dropdown at the bottom of the panel. The fields that change or get new metadata values will turn green. The Metadata Preset tool will override existing metadata in files, so check to ensure that you are not replacing important information. For safety, these new values will not be applied until you click **Save Changes**.\
-![Apply a Metadata Preset](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Apply_a_preset.png)
+![Apply a Metadata Preset](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Apply_a_preset.png)

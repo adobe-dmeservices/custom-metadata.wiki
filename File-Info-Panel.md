@@ -7,4 +7,4 @@
 	
 	You can use File Info to confirm that your metadata changes have been applied to the file. Click on **Raw Data** to view the raw XMP metadata as XML.
 
-	![Raw Data](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Raw%20Data.jpg)
+	![Raw Data](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Raw%20Data.jpg)

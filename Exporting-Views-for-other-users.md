@@ -3,4 +3,4 @@
 
 2.	It is common for admins to create Views and share the JSON with their users via Export to JSON. You can also place the exported JSON on a web server to use the Network Location capability found in the **Tab Manager**.
 
-![Export view to JSON](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Custom_Metadata_Panel_-_View_Editor_Export.png)
+![Export view to JSON](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Custom_Metadata_Panel_-_View_Editor_Export.png)

@@ -32,16 +32,16 @@ Once you edit or create a new metadata field, you will be presented with a pop-u
 In the **Field Type** Dropdown, a user can select the type of metadata field they would like to create. A user can choose one of the following Field Types. See more detail about each field type in the Contents on the right or follow the links from each Field below.
 
 #### AEM Tags ####
-**AEM Tags** is a special case. Adobe Experience Manager can add tags to assets. These tags can relate to projects, marketing rules, asset life cycle, and much more. The **AEM Tags** Field Type allows users to view and modify tags. Admins can constrain what the user sees when the configure the Field. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/blob/master/MetadataAEMTags.md).
+**AEM Tags** is a special case. Adobe Experience Manager can add tags to assets. These tags can relate to projects, marketing rules, asset life cycle, and much more. The **AEM Tags** Field Type allows users to view and modify tags. Admins can constrain what the user sees when the configure the Field. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataAEMTags.md).
 
 #### Date Fields ####
-**Date and Multiple Date** fields allow users to select dates and/or times. Admins can configure the Field to display dates and times in several formats. When a date is specified The date picker will allow users to select a date and time from a calendar. It allows users to type values, and it will attempt to format the text as a date if necessary. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/blob/master/MetadataDate.md).
+**Date and Multiple Date** fields allow users to select dates and/or times. Admins can configure the Field to display dates and times in several formats. When a date is specified The date picker will allow users to select a date and time from a calendar. It allows users to type values, and it will attempt to format the text as a date if necessary. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataDate.md).
 
 #### Checkbox and Checkbox Group Fields ####
 **Checkbox** fields allow users to select one of two predefined values, as defined in the Options. The checkbox will show a checked or unchecked state, or an indeterminate state if the selected file has a value that is different from what is defined in the Options.
 
 **Checkbox Group** fields allow users to select one of many predefined values, as defined in the Options. The values are stored in an array in XMP.
-[Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/blob/master/MetadataCheckboxes.md).
+[Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataCheckboxes.md).
 
 #### Dropdown and Multi-Dropdown Fields ####
 **Dropdown** fields allow users to select one value from a menu. **Multiple Dropdown fields** allow users to select one or more values from a menu. **Multi-Dropdown** fields store values in an array in XMP. You can configure the available menu items in the **Options** tab. Menus can display custom labels for each value to make it easier to read or if your users are familiar with another term for the value.
@@ -221,4 +221,4 @@ As noted above, all field types (except for Section and Subsection Dividers) wil
 - In the example below, the entry for Keywords is highlighted. Keywords uses the property called `subject` in the namespace whose prefix is `dc`.
 - It is common to add metadata to a file and then view the resulting formatting in File Info. Record the Namespace URI, Prefix and property for use in your View.
 
-![Raw Data Specifics](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Reading%20Metadata%20from%20File%20Info.png)
+![Raw Data Specifics](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Reading%20Metadata%20from%20File%20Info.png)

@@ -6,10 +6,10 @@ For instance, if you have three files with different values for pet breed, you c
 	
 In the example below, the selection has many fields with multiple values. Fields which do not have the same value for all items now have a **Multiple Selection Resolution** button. Click the button to see the choices.
 
-	![Multi-Selection Resolution](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Multi-selection-resolution.png)
+![Multi-Selection Resolution](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Multi-selection-resolution.png)
 
 You can preview the choices by hovering over each item in the **Multiple Value Actions** dropdown.
 
-	![Hover over a choice](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Hover_over_a_choice.png)
+![Hover over a choice](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Hover_over_a_choice.png)
 
 Click an item in the list to set the value for the selection. The Field will turn green, and all of the items will inherit the value when you click **Save Changes**. 
