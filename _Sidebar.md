@@ -10,6 +10,11 @@
 - [Using Bridge with the Custom Metadata Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Bridge-with-the-Custom-Metadata-Panel)
 - [Custom Metadata Panel for Photoshop and Illustrator](https://github.com/adobe-dmeservices/custom-metadata/wiki/Custom-Metadata-Panel-for-Photoshop-and-Illustrator)
 - [Custom Metadata Panel for Premiere Pro](https://github.com/adobe-dmeservices/custom-metadata/wiki/Custom-Metadata-Panel-in-Premiere-Pro)
+- Metadata Fields
+	* [AEM Tags](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataAEMTags)
+	* [Checkboxes](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataCheckboxes)
+	* [Dates](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDates)
+	* [Dropdowns](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDropdowns)
 - [Managing Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Metadata#Using-the-View-Editor)
 	* [Metadata Presets](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Presets)
 	* [Managing Conflicting Metadata Values](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Conflicting-Metadata-Values)
