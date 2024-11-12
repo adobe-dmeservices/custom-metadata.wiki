@@ -15,7 +15,7 @@ Form fields include:
 * Checkbox and Checkbox Group
 * Switch and Switch Group
 * Radio Buttons
-* URL fields that link to external web sites
+* URL and Multiple URL fields that link to external web sites
 * Complex structures
 * Hidden fields
 * AEM Tags (special case just for Adobe Experience Manager)
@@ -32,4 +32,6 @@ Exchange link to panel: [https://exchange.adobe.com/creativecloud.details.103752
 
 See a video tour at [https://www.youtube.com/watch?v=_IoMGJiEHss](https://www.youtube.com/watch?v=_IoMGJiEHss)
 
-Special thanks to Martin Gersbach for creating a [repository of useful config files for common metadata namespaces and properties](https://github.com/MuseosAbiertos/Adobe-Bridge-Custom-Metadata-JSON-Presets). We include these in the Custom Metadata Panel, and you can use them in the Tab Manager when you create a new Tab.
+Special thanks to the following, who graciously created example Views that you can use when creating a new Tab:
+- IPTC, for their collaboration and amazingly helpful feedback. 
+- Martin Gersbach for creating a [repository of useful config files for common metadata namespaces and properties](https://github.com/MuseosAbiertos/Adobe-Bridge-Custom-Metadata-JSON-Presets).
