@@ -1,5 +1,5 @@
 ## **Table of Contents**
-- [Overview](https://github.com/adobe-dmeservices/custom-metadata/wiki)
+- [Overview](https://github.com/adobe-dmeservices/custom-metadata/wiki/Custom-Metadata-Panel-user-guide)
 	* [Adobe Bridge](https://github.com/adobe-dmeservices/custom-metadata/wiki/Adobe-Bridge)
 	* [Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata)
 	* [Customizing Metadata](https://github.com/adobe-dmeservices/custom-metadata/wiki/Customizing-Metadata)
