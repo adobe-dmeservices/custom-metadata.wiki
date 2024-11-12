@@ -1,3 +1,4 @@
+#### **Custom Metadata in Photoshop and Illustrator**
 The Custom Metadata Panel is available in Photoshop* and Illustrator. The Custom Metadata Panel has the same functionality as in Adobe Bridge, however it only shows the XMP metadata for the document that is in focus. To access the panel, click **Window > Extensions > Custom Metadata Panel**.
 
 The panel allows users to select a Metadata View, which is a form they can create or modify using the Settings tab. Each View appears as a tab in the Custom Metadata Panel. Users can dock or detach the Custom Metadata Panel just like any other panels in Photoshop or Illustrator.

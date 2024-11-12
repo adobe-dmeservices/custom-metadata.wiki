@@ -12,7 +12,7 @@ To invoke the _What’s New Window_, start with **Custom Metadata tab** > **flyo
 
 ![Whats New - Flyout Menu](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Whats%20New%20-%20Flyout%20Menu.png)
 
-To have the _What’s New Window_ open with the next application launch, click **Preferences **(the gear icon) > check the box **Show What’s New Screen at Next Launch** > **select Done**.
+To have the _What’s New Window_ open with the next application launch, click **Preferences** > check the box **Show What’s New Screen at Next Launch** > click **Done**.
 
 ![Whats New - Preferences](https://github.com/adobe-dmeservices/custom-metadata/blob/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Whats%20New%20-%20Preferences%20Icon.png)
 

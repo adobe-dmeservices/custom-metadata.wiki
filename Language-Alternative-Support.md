@@ -1,4 +1,5 @@
-For many metadata scenarios, it is common for certain properties to represent text that may have localized values. For text fields, you can optionally enable Language Alternatives to display additional fields to users that align with specific localizations.
+### Language Alternatives
+For many metadata scenarios, it is common for certain properties to represent text that may have localized values. For Text fields, you can optionally enable Language Alternatives to display additional fields to users that align with specific localizations.
 
 Once enabled, you can select one or more locale codes to display as alternative entry fields, although it is not required to have a specific language defined. You can select and deselect locale code in the dropdown to enable and disable alternative language fields. As you select each value, you will see the locale code populate in the Language Alternative field. _Note: The list of country codes is prepopulated._  
 

@@ -1,14 +1,15 @@
 ### **Using the Tab Manager**
-1. Metadata Views can be organized into **tabs**. Each tab has a corresponding View, defined by a View JSON file. To open the **Tab Manager**, navigate to **Preferences** and click on the **Tab Management** button. The Tab Manager will open in a new window.
-![Screenshot_6_23_23__2_38_PM](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/f2d7cb39-a177-4952-91c0-d9c1f8b5125d)
+Metadata Views can be organized into **Tabs**. Each tab has a corresponding **View**, defined by a View JSON file. When you create a new Tab, you must include a View. You can load a View JSON that had been exported by another user, load a pre-defined View from the example Views, or enter a URL to load a View JSON from a network location.
+1. To open the **Tab Manager**, navigate to **Preferences** and click on the **Tab Management** button. The Tab Manager will open in a new window.\
+![Locating the Tab Management button on the Preferences Tab](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/f2d7cb39-a177-4952-91c0-d9c1f8b5125d)
 
-2. Click **(+ Add Tab)** to add a new Tab. You can also edit an existing Tab by clicking on its pencil icon.
-![Screenshot_6_23_23__2_40_PM](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/478ee184-4bcf-4d55-83bc-0a71f917e9d1)
+2. Click **(+ Add Tab)** to add a new Tab. You can also edit an existing Tab by clicking on its pencil icon.\
+![The Tab Manager window](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/478ee184-4bcf-4d55-83bc-0a71f917e9d1)
 
-3. Each Tab requires a name and a JSON definition file for its associated View, which can be stored on a Network location or locally.
-![Screenshot_6_23_23__2_52_PM](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/46b25636-3a2b-4fe7-b57e-700144cbd4e0)
+3. Each Tab requires a name and a JSON definition file for its associated View, which can be stored on a Network location or locally.\
+![Entering a name for a Tab in the Tab Manager](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/46b25636-3a2b-4fe7-b57e-700144cbd4e0)
 
-4. If you choose **Local**, you can then either drag and drop an existing JSON file onto the Tab Manager, or create a new one. To create a new View, click **Create New**. This will open the View Editor. When you are finished creating a new View, Save the View and close the window.
+4. If you choose **Local**, you can then either import an existing JSON via drag and drop or by clicking on the drop area, or you can create a new one. To create a new View, click **Create New**. This will open the View Editor. When you are finished creating a new View, Save the View and close the window.
 
 5. If you choose **Network**, enter a URL that resolves to a View JSON file. You may need to provide access credentials, based on your server settings. We recommend that View JSON be publicly available to your users to avoid any access issues. Using URL-based View definition makes it easy for an administrator to centrally manage a View for a workgroup. When the administrator updates the View, everyone in the workgroup gets the updated View when they next launch their Creative Cloud applications.
 	

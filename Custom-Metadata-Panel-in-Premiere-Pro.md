@@ -1,5 +1,5 @@
-### **Overview**
-The Custom Metadata Panel is now compatible with Adobe Premiere Pro, and it offers all the features of the Custom Metadata Panel in Adobe Bridge, Adobe Photoshop, and Adobe Illustrator. For an overview of the base functionality of the Custom Metadata Panel, please review the documentation [here](https://github.com/adobe-dmeservices/custom-metadata/blob/master/User%20Guide.MD).  
+### **Custom Metadata in Premiere Pro**
+The Custom Metadata Panel is available in Adobe Premiere Pro, and it offers all the features of the Custom Metadata Panel in Adobe Bridge, Adobe Photoshop, and Adobe Illustrator. For an overview of the base functionality of the Custom Metadata Panel, please review the documentation [here](https://github.com/adobe-dmeservices/custom-metadata/blob/master/User%20Guide.MD).  
 
 In addition to all custom metadata fields available in other applications, there is a metadata field concept exclusive to Premiere Pro called Clips. A Clip metadata field is intended to be used with source files (clips). These fields are part of the Premiere Pro Project, so they can only be seen and modified in Premiere Pro. Therefore, any edits made to a clip metadata field cannot be viewed in other applications.
 
