@@ -25,7 +25,7 @@ The View will display French as the default, with Spanish, German, Italian, Engl
 
 ![Alternative Language fields show all values, when possible](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/lang-alt-add-values.gif)
 
-Some additional considerations for Language Alternatives:
+#### Some additional considerations for Language Alternatives:
 
 - The default value cannot be empty when other locales have values.
 - Alternative locales appear in the accordion beneath the default value.
@@ -36,3 +36,6 @@ values will be added to the bottom of the accordion.
 have a defined value for this locale, then the _asset's_ <kbd>x-default</kbd> value will be used. If
 this is not defined, then the first defined locale from the asset will be shown. For more details on how
 default values are selected, see **[XMP Specification Part 1, section 8.2.2.4 Language Alternative.](https://github.com/adobe/xmp-docs/blob/master/XMPSpecifications/XMPSpecificationPart1.pdf)**
+
+In the example below, French is defined as the default language, but there is no French value defined, so the English value is shown as the default value. Per the XMP specification, the first defined value will become the default value when a system queries the asset for a specific language and that language is not defined on the asset. The panel indicates that the French value is inherited from the English value. If the user changes the 
+![Example showing what happens when there is no value for the specified default language but other language values are defined](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/lang-alt-inherited-default.png)
