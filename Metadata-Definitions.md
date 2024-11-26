@@ -40,6 +40,10 @@ http://ns.adobe.com/xmp/1.0/DynamicMedia/ | xmpDM
 http://ns.adobe.com/xmp/1.0/Script/ | script
 http://ns.useplus.org/ldf/xmp/1.0/ | plus
 http://purl.org/dc/elements/1.1/ | dc
+http://rs.tdwg.org/ac/terms/ | ac
+http://rs.tdwg.org/dwc/terms/ | dwc
+http://purl.org/ontology/mo/ | mo
+http://rs.tdwg.org/ontology/voc/Collection# | ncd
 http://www.day.com/jcr/cq/1.0 | cq
 http://ns.adobe.com/xap/1.0/sType/ResourceEvent# | stEvt
 http://ns.adobe.com/album/1.0/ | PSAlbum
