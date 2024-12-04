@@ -40,35 +40,35 @@ Once you edit or create a new metadata Field, you will be presented with a pop-u
 See more detail about each Field type in the Contents on the right or follow the **Learn more** links from each Field below.
 
 #### AEM Tags ####
-**AEM Tags** is a special case. Adobe Experience Manager can add tags to assets. These tags can relate to projects, marketing rules, asset life cycle, and much more. The **AEM Tags** Field Type allows users to view and modify tags. Admins can constrain what the user sees when the configure the Field. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataAEMTags.md).
+**AEM Tags** is a special case. Adobe Experience Manager can add tags to assets. These tags can relate to projects, marketing rules, asset life cycle, and much more. The **AEM Tags** Field Type allows users to view and modify tags. Admins can constrain what the user sees when the configure the Field. [Learn more](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataAEMTags).
 
 #### Date Fields ####
-**Date and Multiple Date** Fields allow users to select dates and/or times. Admins can configure the Field to display dates and times in several formats. When a date is specified The date picker will allow users to select a date and time from a calendar. It allows users to type values, and it will attempt to format the text as a date if necessary. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataDate.md).
+**Date and Multiple Date** Fields allow users to select dates and/or times. Admins can configure the Field to display dates and times in several formats. When a date is specified The date picker will allow users to select a date and time from a calendar. It allows users to type values, and it will attempt to format the text as a date if necessary. [Learn more](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDate).
 
 #### Checkbox and Checkbox Group Fields ####
 **Checkbox** Fields allow users to select one of two predefined values, as defined in the Options. The checkbox will show a checked or unchecked state, or an indeterminate state if the selected file has a value that is different from what is defined in the Options.
 
 **Checkbox Group** Fields allow users to select one of many predefined values, as defined in the Options. The values are stored in an array in XMP.
-[Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataCheckboxes.md).
+[Learn more](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataCheckboxes).
 
 #### Dropdown and Multi-Dropdown Fields ####
 **Dropdown** Fields allow users to select one value from a menu. **Multiple Dropdown Fields** allow users to select one or more values from a menu. **Multi-Dropdown** Fields store values in an array in XMP. You can configure the available menu items in the **Options** tab. Menus can display custom labels for each value to make it easier to read or if your users are familiar with another term for the value.
 
 **Multi-Dropdown** Fields also have a feature called **Selection Groups**, which allow you to define a menu option that will select other related values. For instance, if your menu had a choice of different breeds of dogs, cats and birds, you could have a menu choice "All cats" that would select all of the cat breeds in the menu. Multi-Dropdown Fields also can be configured to allow users to enter their own values when their choice does not appear in the menu.
 
-You can also configure **Dropdown and Multi-Dropdown** menus with a filter to reduce the options based on the value in another Field. This is very helpful in reducing errors in data entry when one choice affects another. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataDropdown.md)
+You can also configure **Dropdown and Multi-Dropdown** menus with a filter to reduce the options based on the value in another Field. This is very helpful in reducing errors in data entry when one choice affects another. [Learn more](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDropdown)
 
 #### Radio Groups ####
-**Radio Group** Fields allow users to select one of several predefined values using a Radio Button. These can be arranged horizontally or vertically. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataRadioGroup.md)
+**Radio Group** Fields allow users to select one of several predefined values using a Radio Button. These can be arranged horizontally or vertically. [Learn more](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataRadioGroup)
 
 #### Switch and Switch Group Fields ####
-**Switch** Fields allow users to select one of two predefined values using a switch. The user clicks the switch to enable it and again to disable it. Switch Groups can have multiple values, and you can set the display orientation of the Switch Group to horzontal or vertical. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataSwitch.md)
+**Switch** Fields allow users to select one of two predefined values using a switch. The user clicks the switch to enable it and again to disable it. Switch Groups can have multiple values, and you can set the display orientation of the Switch Group to horzontal or vertical. [Learn more](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSwitch)
 
 #### Text and Multi-Text Fields ####
-**Text** Fields provide a single free-form text entry for a property. **Multiple Text** Fields allow users to create multiple free-form text entries for a single property that will be stored in an array. Any text can be included. Text Fields can display as a single line or multi line Field. For multi line, enable the **Multi Line** option in the Advanced tab. [Learn more](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/MetadataText.md)
+**Text** Fields provide a single free-form text entry for a property. **Multiple Text** Fields allow users to create multiple free-form text entries for a single property that will be stored in an array. Any text can be included. Text Fields can display as a single line or multi line Field. For multi line, enable the **Multi Line** option in the Advanced tab. [Learn more](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataText)
 
 **Language Alternatives are supported.** To use Language Alternatives, enable **Language Alternative** in the Advanced Tab.\
-*Note: Multiple Text fields do not yet support Language Alternatives* [Learn more about Language Alternatives](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/Language-Alternative-Support.md)
+*Note: Multiple Text fields do not yet support Language Alternatives* [Learn more about Language Alternatives](https://github.com/adobe-dmeservices/custom-metadata/wiki/Language-Alternative-Support)
 
 #### Section Divider ####
 **Section Divider** is used to separate metadata into logical blocks in your form.

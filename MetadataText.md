@@ -5,7 +5,7 @@
 - By default, this option will target the Default Language Alternative. You can add one or more specific languages in the Language Alternative(s) option. Start typing a country or region code, then select the specific code from the list. You can remove codes by clicking the X next to the country code.\
 *Note: the list of country codes is pre-defined.*
 - The first country code you add will become the defined Default code. You can change it by choosing a different default Language Alternative in the **Default Language Alternative** dropdown. You can select only one default option.
-- [Learn more about Language Alternatives](https://github.com/adobe-dmeservices/custom-metadata.wiki/raw/master/Language-Alternative-Support.md)
+- [Learn more about Language Alternatives](https://github.com/adobe-dmeservices/custom-metadata/wiki/Language-Alternative-Support)
 
 #### Multiple Text ####
 **Multiple Text** Fields allow users to create multiple free-form text entries for a property. By default, these entries will be included in an unordered list, or bag, in the XMP for the designated property. To change the array type, select **Seq** or **Bag** from the **Array Type** menu on the Advanced Tab.
