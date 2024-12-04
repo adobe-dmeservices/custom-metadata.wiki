@@ -23,7 +23,7 @@ You can optionally use **Dependencies** to set one or more fields that must have
 - To configure, choose one or more fields from the **Dependencies** dropdown in the **Advanced** tab. The dropdown will display all currently defined fields, so you will need to define fields before you can use them as Dependencies for other fields.
 
 #### Filter Options
-You can use **Filter Options** to specify one field whose value will be used to filter the values in your dropdown. Filter Options are defined by the `parent` key. You can use a single text value or an array of acceptable values, and the values must exactly match the `values`, not the `label`, from the field you choose in Filter Options.
+You can use **Filter Options** to specify one field whose value will be used to filter the values in your dropdown. Filter Options are defined by the `parent` key. You can use a single text value or an array of acceptable values, and the values must exactly match the `value`, not the `label`, from the field you choose in Filter Options.
 
 For example, if you had a Dropdown field called *Pet Type* with values "dog", "cat" and "bird", you could make a second field called "breed" that uses Pet Type to filter its options based on the value of `pet`. When the user selects "cat" as the breed, the menu defined below would show "Maine Coon" and "Other," because those have "cat" in their parent.
 
@@ -57,7 +57,7 @@ For example, if you had a Dropdown field called *Pet Type* with values "dog", "c
 
 You can enable users to enter their own values outside of the option list. To enable this feature, enable **Allow User Defined Values** on the Basic tab.
 
-**Multi-Dropdown** stores selected values in an array. It uses a Bag by defaul, however you can switch between **Bag** and **Seq** using the **Array Type** menu on the Advanced Tab.
+**Multi-Dropdown** stores selected values in an array. It uses a Bag by default, however you can switch between **Bag** and **Seq** using the **Array Type** menu on the Advanced Tab.
 
 #### Selection Groups
 You can use **Selection Groups** to connect one or more items together to make bulk selection easier. Selection Groups are defined by the `group` key, and they require an array. When a user selects an item, all items whose `group` matches the selected item's `value` will also be selected. Selection Groups are common when certain values are usually selected together, such as product families or related items.
