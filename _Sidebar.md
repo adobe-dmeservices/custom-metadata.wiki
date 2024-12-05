@@ -18,7 +18,8 @@
 - [File Info Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/File-Info-Panel)
 - [What's New Window](https://github.com/adobe-dmeservices/custom-metadata/wiki/What's-New-Window)
 - [Using the Tab Manager](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-Tab-Manager)
-- [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
+- Managing Views
+	* [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
 	* [Enabling Multiline and Edit Content/Order](https://github.com/adobe-dmeservices/custom-metadata/wiki/Enabling-Multiline-and-Edit-Contents---Order)
 	* [Language Alternative Support](https://github.com/adobe-dmeservices/custom-metadata/wiki/Language-Alternative-Support)
 	* [Assigning Dependencies](https://github.com/adobe-dmeservices/custom-metadata/wiki/Assigning-Dependencies)
@@ -26,7 +27,7 @@
 	* [Filtering Options](https://github.com/adobe-dmeservices/custom-metadata/wiki/Filtering-Options)
 	* [Exporting Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Managing-Views)
 	* [Accessing Properties in a Structure](https://github.com/adobe-dmeservices/custom-metadata/wiki/Accessing-Properties-in-a-Structure)
-- Metadata Fields
+- Metadata Field details
 	* [AEM Tags](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataAEMTags)
 	* [Checkboxes and Checkbox Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataCheckboxes)
 	* [Dates and Multiple Dates](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDates)
@@ -34,4 +35,5 @@
 	* [Radio Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataRadioGroups)
 	* [Switches and Switch Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSwitch)
 	* [Text and Multiple Text Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataText)
+	* [URL Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataURL)
 - [Metadata Definitions](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Definitions)
