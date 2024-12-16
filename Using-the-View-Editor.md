@@ -13,16 +13,18 @@ When you create a new View or edit an existing View, the **View Editor** Panel w
 - To create a new metadata Field, click **Add Metadata**.
 - To edit existing metadata Fields, click the **pencil icon** ![Edit Field icon](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Smock_Edit_18_N.svg) next to the metadata Field you want to modify.
 - To reorder Fields, select one or more Fields, then drag them up or down, then release when they are in the right place. The Fields will remain selected, so you may need to deselect if you want to perform further adjustments to the Field order.
-- To remove a Field, select it and then click **Delete selected**.
 - To duplicate one or more Fields, select them and then click **Duplicate selected**
 - To copy one or more Fields for pasting into the current or another View, select them and then click **Copy selected**
 - To paste one or more Fields into a View, first copy those fields and then navigate to the View Editor for that View. Click **Paste copied property**. This will paste the Fields into the current View and clear the View Clipboard.
 
 ![How to edit a Field's details](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/51bc98e2-2c1c-485a-a5f2-1d679a8558d1)
 
+- To remove a Field, select it and then click **Delete selected**.
+
 ![The buttons that appear once you select one or more Fields in the View Editor](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/buttons_on_edit_screen.png)
 
-Once you edit or create a new metadata Field, you will be presented with a pop-up like the one below. You must enter values on the Basic tab before you can enter values in other tabs. _Note: some common metadata properties have specific structures. Be sure you know what kind of data your desired property will accept before making a Field with the Custom Metadata Panel._
+When you create or edit a Field, you must enter values on the Basic tab before you can enter values in other tabs.\
+_Note: some common metadata properties have specific pre-defined values or formatting. Be sure to consult your schema definition before creating or modifying a Field with the Custom Metadata Panel. Know that you can always copy properties from existing Views and paste them into other Views. See ![Using Example Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Example-Views) for more details._
 
  ![Managing Field details](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/be5dde79-36a3-404f-9011-7cf6feeffa37)
 

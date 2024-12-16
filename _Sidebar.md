@@ -17,10 +17,11 @@
 	* [Reverting Changes](https://github.com/adobe-dmeservices/custom-metadata/wiki/Reverting-Changes)
 - [File Info Panel](https://github.com/adobe-dmeservices/custom-metadata/wiki/File-Info-Panel)
 - [What's New Window](https://github.com/adobe-dmeservices/custom-metadata/wiki/What's-New-Window)
-- [Using the Tab Manager](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-Tab-Manager)
+- Managing Tabs
+    * [Using the Tab Manager](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-Tab-Manager)
+    * [Using Example Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Example-Views) 
 - Managing Views
 	* [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor)
-	* [Enabling Multiline and Edit Content/Order](https://github.com/adobe-dmeservices/custom-metadata/wiki/Enabling-Multiline-and-Edit-Contents---Order)
 	* [Language Alternative Support](https://github.com/adobe-dmeservices/custom-metadata/wiki/Language-Alternative-Support)
 	* [Assigning Dependencies](https://github.com/adobe-dmeservices/custom-metadata/wiki/Assigning-Dependencies)
 	* [Changing Array Type to Bag or Sequence](https://github.com/adobe-dmeservices/custom-metadata/wiki/Changing-Array-Type-to-Bag-or-Sequence)
