@@ -24,7 +24,7 @@ When you create a new View or edit an existing View, the **View Editor** Panel w
 ![The buttons that appear once you select one or more Fields in the View Editor](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/buttons_on_edit_screen.png)
 
 When you create or edit a Field, you must enter values on the Basic tab before you can enter values in other tabs.\
-_Note: some common metadata properties have specific pre-defined values or formatting. Be sure to consult your schema definition before creating or modifying a Field with the Custom Metadata Panel. Know that you can always copy properties from existing Views and paste them into other Views. See ![Using Example Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Example-Views) for more details._
+_Note: some common metadata properties have specific pre-defined values or formatting. Be sure to consult your schema definition before creating or modifying a Field with the Custom Metadata Panel. Know that you can always copy properties from existing Views and paste them into other Views. See [Using Example Views](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-Example-Views) for more details._
 
  ![Managing Field details](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/be5dde79-36a3-404f-9011-7cf6feeffa37)
 
