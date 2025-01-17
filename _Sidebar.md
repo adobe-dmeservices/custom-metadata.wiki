@@ -32,7 +32,7 @@
 	* [AEM Tags](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataAEMTags)
 	* [Checkboxes and Checkbox Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataCheckboxes)
 	* [Dates and Multiple Dates](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDates)
-	* [Dropdowns and Multiple Dropdowns](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDropdowns)
+	* [Dropdowns and Multiple Dropdowns](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDropdown)
 	* [Radio Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataRadioGroups)
 	* [Switches and Switch Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSwitch)
 	* [Text and Multiple Text Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataText)
