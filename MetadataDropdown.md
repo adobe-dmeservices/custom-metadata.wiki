@@ -50,6 +50,7 @@ For example, if you had a Dropdown field called *Pet Type* with values "dog", "c
     }
 ]
 ```
+You can also enable **Auto select when filtered**. This will automatically select one option when the filtered options reduce to only one choice. This can help with data entry, especially when there are dependent Fields.
 
 #### Multi-Dropdown Fields ####
 **Multi-Dropdown** fields allow users to select multiple value from a menu. It has all of the same configuration options as a **Dropdown**, with two additional configuration options.
@@ -58,10 +59,10 @@ You can enable users to enter their own values outside of the option list. To en
 
 **Multi-Dropdown** stores selected values in an array. It uses a Bag by default, however you can switch between **Bag** and **Seq** using the **Array Type** menu on the Advanced Tab.
 
-#### Selection Groups
-You can use **Selection Groups** to connect one or more items together to make bulk selection easier. Selection Groups are defined by the `group` key, and they require an array. When a user selects an item, all items whose `group` matches the selected item's `value` will also be selected. Selection Groups are common when certain values are usually selected together, such as product families or related items.
+#### Selection Groups for Multi-Dropdowns
+You can use **Selection Groups** with Multi-Dropdown Fields to connect one or more items together to make bulk selection easier. Selection Groups are defined by the `group` key, and they require an array. When a user selects an item, all items whose `group` matches the selected item's `value` will also be selected. Selection Groups are common when certain values are usually selected together, such as product families or related items.
 
-For example, if a user selects "All Dogs" from the dropdown defined below, the `value` will be `all dogs`. This will automatically select all of the items with the group that matches `all dogs`. Groups can contain arrays of values, so items can belong to one or more selection group.
+For example, if a user selects "All Dogs" from the dropdown defined below, the `value` will be `[all dogs,schnauzer,doberman,chinook]`because all of those items have `all dogs` as their Group selector. Groups can contain more than one value in the array, so items can belong to one or more selection group.
 
 ```javascript
 [

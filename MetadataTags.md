@@ -25,7 +25,7 @@ For instance, in the example below, if the user types "do" then the list will di
 		}
 	]
 ```
-Tags do not support `parent` or `group`. 
+Tags do not support the `parent` or `group` keys.
 
 #### Dependencies ####
 You can optionally use **Dependencies** to set one or more Fields that must have data before a user can enter data in this Field. This Field will be disabled until there is a value present in the Field you specify in **Dependencies**. [Learn more about Dependencies](https://github.com/adobe-dmeservices/custom-metadata/wiki/Assigning-Dependencies)
