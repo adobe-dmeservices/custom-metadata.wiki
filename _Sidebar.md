@@ -31,10 +31,11 @@
 - Metadata Field details
 	* [AEM Tags](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataAEMTags)
 	* [Checkboxes and Checkbox Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataCheckboxes)
-	* [Dates and Multiple Dates](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDates)
+	* [Dates and Multiple Dates](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDate)
 	* [Dropdowns and Multiple Dropdowns](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDropdown)
 	* [Radio Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataRadioGroups)
 	* [Switches and Switch Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSwitch)
+	* [Tags](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataTags)
 	* [Text and Multiple Text Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataText)
 	* [URL Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataURL)
 - [Metadata Definitions](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Definitions)
