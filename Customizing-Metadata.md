@@ -1,5 +1,5 @@
 #### **Customizing Metadata**
-**Custom Metadata Panel** helps Admins and end users build, manage and share custom metadata forms for use in Creative Cloud desktop applications. The panel supports the following form types: Dates, Text, Numbers, URLs, Dropdown Menus, Checkboxes and Checkbox Groups, Switches and Switch Groups, Radio Buttons, Tags (Constrained value fields), complex Structures, Hidden Fields (used for syncing), and a special form item to support AEM Tags. See the articles about each form type for more information.
+**Custom Metadata Panel** helps Admins and end users build, manage and share custom metadata forms for use in Creative Cloud desktop applications. The panel supports the following form types: Dates, Text, Numbers, URLs, Dropdown Menus, Checkboxes and Checkbox Groups, Switches and Switch Groups, Radio Buttons, Tags (Constrained value fields), complex Structures, Hidden Fields (used for syncing), Tables, and a special form item to support AEM Tags. See the articles about each form type for more information.
 
 In addition, Admins and end users can focus the metadata experience via **Custom Tool Tip, Custom Placeholder Text, Dependencies, Filters, Selection Groups, and Sync to another field**:
 -	**Custom Tool Tip**
@@ -15,4 +15,4 @@ In addition, Admins and end users can focus the metadata experience via **Custom
 -   **Sync to another field**
 	-	You can Sync the values between two or more fields. The fields must be of the same type, or they can be Hidden fields. This is useful if your metadata schema expects certain property values to be duplicated to other properties.
 
-You can read more about how to configure these options in the **Using the Editor** section.
+Not all field types support all of these options. See the documentation for a specific field to see what options that field supports.
