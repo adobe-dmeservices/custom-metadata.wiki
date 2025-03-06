@@ -36,6 +36,7 @@
 	* [Radio Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataRadioGroups)
 	* [Switches and Switch Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSwitch)
 	* [Tags](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataTags)
+	* [Tables](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataTables)
 	* [Text and Multiple Text Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataText)
 	* [URL Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataURL)
 - [Metadata Definitions](https://github.com/adobe-dmeservices/custom-metadata/wiki/Metadata-Definitions)
