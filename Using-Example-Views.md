@@ -1,4 +1,4 @@
-Custom Metadata ships with a collection of example Views that have been curated by partners and Standards bodies. You can use these examples as is or bring properties from one or more Views into a new View that best aligns with your needs.
+Custom Metadata ships with a collection of example Tabs and Views that have been curated by partners and Standards bodies. You can use these examples as is or bring properties from one or more Views into a new View that best aligns with your needs.
 
 When you make a new Tab with a local View, you must create a new one or choose from one of the examples. Examples are organized by their contributor. These examples include properly formatted pre-defined options to ensure compliance with Standards and accuracy in data entry.
 
@@ -20,5 +20,6 @@ Standards-based examples include:
   - REF17861
   - VRA Work (with and without Structures)
   - XMP Rights
+- [PLUS](https://www.useplus.com)
 
 If you are a Standards body and would like to contribute to the example View collection, please [open an issue in this repository](https://github.com/adobe-dmeservices/custom-metadata/issues/new/choose).
