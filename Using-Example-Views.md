@@ -21,5 +21,7 @@ Standards-based examples include:
   - VRA Work (with and without Structures)
   - XMP Rights
 - [PLUS](https://www.useplus.com)
+- [Astronomy Visualization Metadata Standard
+](https://virtualastronomy.org/avm_metadata.php)
 
 If you are a Standards body and would like to contribute to the example View collection, please [open an issue in this repository](https://github.com/adobe-dmeservices/custom-metadata/issues/new/choose).
