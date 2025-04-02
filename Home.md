@@ -33,6 +33,7 @@ Exchange link to panel: [https://exchange.adobe.com/creativecloud.details.103752
 ***For Enterprise customers who cannot create Managed Packages to deploy Marketplace extensions, we have made it available as a Release. See the [Releases section of this repository](https://github.com/adobe-dmeservices/custom-metadata/releases) to get the latest version.***
 
 See a video tour at [https://youtu.be/48T_xxx_i6Y](https://youtu.be/48T_xxx_i6Y)
+
 See an overview of what's new in Version 2.0.5 and 2.0.6 at [https://youtu.be/r3iqeYmCtTM](https://youtu.be/r3iqeYmCtTM)
 
 Special thanks to the following, who graciously created example Views that you can use when creating a new Tab:
