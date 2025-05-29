@@ -13,3 +13,20 @@ The Preset Menu items may have a warning symbol. If so, the View has none of the
 
 2. To apply a Metadata Preset, select one or more assets and choose a Preset from the Metadata Preset Dropdown at the bottom of the panel. The fields that change or get new metadata values will turn green. The Metadata Preset tool will override existing metadata in files, so check to ensure that you are not replacing important information. For safety, these new values will not be applied until you click **Save Changes**.\
 ![Apply a Metadata Preset](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/Apply_a_preset.png)
+
+3. To redefine a preset, follow these steps:
+   1. Browse to an asset which has the appropriate Metadata values applied.
+   2. Select the Preset by name and then click the trash can to remove the existing preset.
+   3. If you want to change the name of the Preset, you can change the name now.
+   4. Lastly, click + to redefine the Preset using the currently selected asset.
+
+### **Importing and exporting Presets**
+Users can export Presets to share with other users. This is helpful when a group of people need to use the same template when working with assets.
+
+To export a Preset, open the Preferences pane and then click on **^ Export Preset...**. Select a preset from the menu, then choose a location to save it. Presets are JSON files. While you can edit them in an external editor, take care not to change the structure of the data in the file.\
+![Export Preset](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/preset_export.png)
+
+To import a Preset, open the Preferences pane and then click on **Import Preset...**. Browse to a Preset JSON file and select it.\
+![Import Preset](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/preset_import.png)
+
+If the Preset exists (by name), then you can choose to replace the existing Preset with the new one, or merge the two Presets. If you choose Merge, then any properties that exist in the imported Preset will replace properties in the existing Preset, but any properties that are unique to the existing Preset will remain after the import.
