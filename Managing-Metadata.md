@@ -32,6 +32,18 @@
 		-	AEM Tags is a special kind of tag. Adobe Experience Manager (AEM) includes a hierarchical tagging architecture for assets, and this form mirrors its functionality. Admins must configure it using specially formatted JSON that is available to them in their AEM instance. Users can navigate the hierarchy of tags and select one or more tags. Users can also type to filter available tags. Once applied, these tags will appear in the Tags field of the Metadata Detail page for the asset, once the asset is ingested into AEM.
 	-	**Dividers and Subsection Dividers**
 		-	Dividers offer a way to separate forms into sections. Dividers appear with a large font and rule below the text. Subsection Dividers are smaller and do not have a rule.
+	-	**Map**
+		-	The Map field displays an interactive map based on the GPS coordinates embedded in the file. Users can zoom and pan the map. See [Map](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataMap) for details.
+	-	**History**
+		-	The History field shows the modification history recorded in the file's XMP metadata (`xmpMM:History`). Each entry shows the action, timestamp, and software that made the change. See [History](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataHistory) for details.
+	-	**Links**
+		-	The Links field lists the files linked into the current document. Clicking a link navigates to that file in Bridge, or selects it in the host application. See [Links](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataLinks) for details.
+	-	**Fonts**
+		-	The Fonts field lists the fonts used in the document, with their type (OpenType, TrueType, etc.) and a CSV export option. See [Fonts](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataFonts) for details.
+	-	**Swatches and Plates**
+		-	The Swatches field displays the color swatches used in the document as color chips, with an option to export them as an Adobe Swatch Exchange (.ase) file. The Plates field displays the ink separations used for print production. See [Swatches and Plates](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSwatches) for details.
+	-	**Search**
+		-	The Search field (Bridge only) lets users search across files in the current folder by metadata value. Results are presented as a Bridge collection. See [Search](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSearch) for details.
 
 3.	You can now edit the values in the form. As you make changes, the form will highlight those changes with green borders or green checkmarks. When you are satisfied with the changes that you have made to the file's metadata, click **Save Changes**. If you have made changes and then are dissatisfied with these changes, then you can click **Revert**. This changes the metadata back to the previous save state.
 	- ***Important Note:** If you deselect your file or select another file, the Custom Metadata panel will warn you and ask if you want to commit your changes before changing the selection.*

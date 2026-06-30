@@ -4,7 +4,9 @@
 For instance, if an image was created using several cameras, you might want to record correlated details about shutter speed, aperture, lens length, filters and so on for each camara separately. While a Structure could do this, many asset management systems do not understand Structures. Using a Table, each row in the table would then correspond to a specific lens and its characteristics.
 
 Once you create a Table field, you can add properties, which will be shown left to right in the Form. Tables support Text, Number, and Dropdown field types.
-_Note that fields within a Table have reduced features. For instance, Language Alternatives are not supported with Text and there are no number formatting options with Number._
+_Note that fields within a Table have reduced features. For instance, Language Alternatives are not supported with Text._
+
+Number columns in a Table support the same [EXIF rational format, decimal places, and display unit](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataNumber) options as standalone Number fields. These options appear in the Configurator when editing a Number column inside a Table.
 - Select the Table at the top of the hierarchy on the left, then click the <b>+ Insert Child</b> button at the bottom of the hierarcy view.
 - Chose a field type for the new property. Unlike a Structure, each child is an independent property in the asset's XMP. Enter its required details and set any additional options, if desired.
 - Add additional properties as required. 

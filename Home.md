@@ -7,7 +7,7 @@ The panel is completely customizable and helps end users and DAM managers tune t
 Form fields include:
 * Text and Multiple Text
 * Language Alternatives for Text Fields
-* Numbers and Multiple Numbers
+* Numbers and Multiple Numbers (with EXIF rational format, decimal precision, and display unit support)
 * Tags (like Keywords)
 * Dropdown
 * Multi-select Dropdown
@@ -21,8 +21,14 @@ Form fields include:
 * Calculations
 * Hidden fields
 * AEM Tags (special case just for Adobe Experience Manager)
+* GPS Map (interactive map from EXIF coordinates)
+* File History (XMP modification history)
+* Linked Files (placed assets with navigation and collection support)
+* Fonts Used (font list with type badges and CSV export)
+* Swatches and Plates (color swatches with ASE export, ink separations)
+* Search (metadata search across files in Bridge)
 
-Other features include a read-only entries, synced field values, section dividers, a built-in form editor, form definition file import and export, and the ability to use a URL as the location for the form. This last feature is ideal for Enterprise or group applications, where a DAM Manager posts the form to a common location and all users get the latest and greatest.
+Other features include read-only entries, synced field values, section dividers, a built-in form editor, form definition file import and export, and the ability to use a URL as the location for the form. This last feature is ideal for Enterprise or group applications, where a DAM Manager posts the form to a common location and all users get the latest and greatest.
 
 See the Table of Contents for help with using and configuring the panel.
 
