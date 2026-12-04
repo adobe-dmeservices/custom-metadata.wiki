@@ -1,6 +1,8 @@
 ### **Managing Metadata**
 
-1.	When you select an image, the Custom Metadata Panel on the left-hand side of the screen should populate with several fields. These fields are alterable via the [View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor) and can be used to define distinct data on a specified image. 
+Use the [Field Types and Compatibility](Field-Types-and-Compatibility) catalog for the complete field set. The descriptions below retain common workflows; they are not an exhaustive catalog. A View determines the form, not metadata writability.
+
+1.	When you select a supported asset, the Custom Metadata Panel should populate with fields from the active View. These fields are configurable via the [View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor).
 
 	- ***Important Note:** While Bridge provides a set of predefined forms in the built-in Metadata Panel (seen on the right below), users can configure the Custom Metadata panel to consolidate metadata fields from several of the Bridge forms, or introduce completely new metadata schemas to Bridge. See the [View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor) section for more details.*
 
@@ -29,7 +31,7 @@
 	-	**Constrained value fields (Tags)**
 		-	Tags are similar to text fields, however their values are constrained to specific values. Users can type in the field and all matching predefined values will appear below the field, similar to a dropdown. Users can see all available tags by typing and deleting everything in the field. Users can apply multiple tags to a file.
 	-	**AEM Tags**
-		-	AEM Tags is a special kind of tag. Adobe Experience Manager (AEM) includes a hierarchical tagging architecture for assets, and this form mirrors its functionality. Admins must configure it using specially formatted JSON that is available to them in their AEM instance. Users can navigate the hierarchy of tags and select one or more tags. Users can also type to filter available tags. Once applied, these tags will appear in the Tags field of the Metadata Detail page for the asset, once the asset is ingested into AEM.
+		-	AEM Tags uses AEM's taxonomy. Admins can load the vocabulary from AEM or provide its JSON; users can browse and filter tags. For AEM-linked assets, [metadata saves go to AEM](AEM-and-Adobe-Asset-Link), not an independently rewritten local checkout.
 	-	**Dividers and Subsection Dividers**
 		-	Dividers offer a way to separate forms into sections. Dividers appear with a large font and rule below the text. Subsection Dividers are smaller and do not have a rule.
 	-	**Map**
@@ -45,9 +47,15 @@
 	-	**Search**
 		-	The Search field (Bridge only) lets users search across files in the current folder by metadata value. Results are presented as a Bridge collection. See [Search](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSearch) for details.
 
-3.	You can now edit the values in the form. As you make changes, the form will highlight those changes with green borders or green checkmarks. When you are satisfied with the changes that you have made to the file's metadata, click **Save Changes**. If you have made changes and then are dissatisfied with these changes, then you can click **Revert**. This changes the metadata back to the previous save state.
+3.	Edit the values in the form and review the green pending-change indicators. Click **Save Changes** in Bridge or **Commit Changes** in document hosts. Also save the host document to persist committed document metadata. **Revert** restores form values in the current selection/session; do not treat it as a guaranteed rollback of previously saved file or AEM metadata. See [Reverting Changes](Reverting-Changes).
 	- ***Important Note:** If you deselect your file or select another file, the Custom Metadata panel will warn you and ask if you want to commit your changes before changing the selection.*
 
 4.	To validate changes or to view the entire XMP metadata record for a file, you can right click on an image and choose **File Info…**. You can also select the file and choose **File>File Info…** or use the keyboard shortcut **cmd/ctrl - i**.
 
 	![File Info](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/File%20Info.jpg)
+
+### Saving and unavailable states
+
+Wait while **Saving...** is shown. **File Locked** means the file cannot currently be written; **AEM Unavailable** means the authoritative AEM metadata source is unavailable. Do not assume autosave, local fallback, or that a View setting overrides either state. Lightroom uses its own save workflow, not these CEP button labels.
+
+For newer workflows, see [Image Regions](MetadataImageRegions), [Quicktime Metadata](MetadataQuickTime), [Office Document Metadata](MetadataOffice), [Hierarchical Tags](MetadataHierarchicalTags), [AEM AI suggestions](MetadataAEMAI), [Calculation](MetadataCalculation), and [Hidden synchronization](Hidden-Fields-and-Synchronization).

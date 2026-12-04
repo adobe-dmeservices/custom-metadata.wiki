@@ -4,33 +4,15 @@
 The Custom Metadata Panel provides Enterprises and individuals with a way to focus their attention on critical metadata in one panel.
 
 The panel is completely customizable and helps end users and DAM managers tune their metadata view for maximum accuracy and efficiency. With many form field types and available metadata presets, it expands the metadata capabilities of Creative Cloud Desktop applications without using XML or special coding.
-Form fields include:
-* Text and Multiple Text
-* Language Alternatives for Text Fields
-* Numbers and Multiple Numbers (with EXIF rational format, decimal precision, and display unit support)
-* Tags (like Keywords)
-* Dropdown
-* Multi-select Dropdown
-* Date and Multi-Date
-* Checkbox and Checkbox Group
-* Switch and Switch Group
-* Radio Buttons
-* URL and Multiple URL fields that link to external web sites
-* Complex structures
-* Tables
-* Calculations
-* Hidden fields
-* AEM Tags (special case just for Adobe Experience Manager)
-* GPS Map (interactive map from EXIF coordinates)
-* File History (XMP modification history)
-* Linked Files (placed assets with navigation and collection support)
-* Fonts Used (font list with type badges and CSV export)
-* Swatches and Plates (color swatches with ASE export, ink separations)
-* Search (metadata search across files in Bridge)
+See the canonical [Field Types and Compatibility](Field-Types-and-Compatibility) catalog for ordinary XMP controls, Structures and Tables, Calculation and Hidden synchronization, Hierarchical Tags, Image Regions, Quicktime and Office metadata, AEM Tags and AI suggestions, informational fields, and Bridge search.
+
+This guide describes [version 2.0.31](https://github.com/adobe-dmeservices/custom-metadata/releases/tag/2.0.31), including remote Views in Lightroom Classic and [guided View recovery](Troubleshooting-Views). A View defines a form, not metadata writability: support varies by host, file format, and connection state. Lightroom has a [separate supported field set](Custom-Metadata-Panel-in-Lightroom-Classic).
 
 Other features include read-only entries, synced field values, section dividers, a built-in form editor, form definition file import and export, and the ability to use a URL as the location for the form. This last feature is ideal for Enterprise or group applications, where a DAM Manager posts the form to a common location and all users get the latest and greatest.
 
 See the Table of Contents for help with using and configuring the panel.
+
+Start with the [user guide](Custom-Metadata-Panel-user-guide), [View Editor](Using-the-View-Editor), and [Preferences](Preferences-and-Display). Administrators editing JSON can use the [Advanced Configuration reference](Advanced-Configuration). New UI captures are tracked in the [pending screenshot checklist](Documentation-Screenshot-Checklist).
 
 Exchange link to panel: [https://exchange.adobe.com/creativecloud.details.103752.html](https://exchange.adobe.com/creativecloud.details.103752.html)
 

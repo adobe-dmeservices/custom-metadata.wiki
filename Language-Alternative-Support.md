@@ -37,5 +37,15 @@ have a defined value for this locale, then the _asset's_ <kbd>x-default</kbd> va
 this is not defined, then the first defined locale from the asset will be shown. For more details on how
 default values are selected, see **[XMP Specification Part 1, section 8.2.2.4 Language Alternative.](https://github.com/adobe/xmp-docs/blob/master/XMPSpecifications/XMPSpecificationPart1.pdf)**
 
-In the example below, French is defined as the default language, but there is no French value defined, so the English value is shown as the default value. Per the XMP specification, the first defined value will become the default value when a system queries the asset for a specific language and that language is not defined on the asset. The panel indicates that the French value is inherited from the English value. If the user changes the 
+In the example below, French is defined as the default language, but there is no French value defined, so the English value is shown as the default value. Per the XMP specification, the first defined value will become the default value when a system queries the asset for a specific language and that language is not defined on the asset. The panel indicates that the French value is inherited from the English value. If the user changes the displayed French entry, review the resulting language values before saving; inherited text is not a translation.
 ![Example showing what happens when there is no value for the specified default language but other language values are defined](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/lang-alt-inherited-default.png)
+
+#### Store as Lang-Alt (default only)
+
+Eligible single-value Checkbox, Date, Dropdown, Number, RadioGroup, Switch, and URL controls can use **Store as Lang-Alt (default only)**. The control still edits a single value, but stores it through `x-default` language-alternative metadata. It does not provide a full locale accordion. Use it only when the property schema calls for this storage.
+
+Text-family controls use full language-alternative handling, including supported multiple-value handling; do not apply the default-only option as an array workaround. See [the exact language JSON settings](Advanced-Configuration-Fields).
+
+#### Merge All by language
+
+For multiple selected assets, Lang-Alt **Merge All** deduplicates values within each language and joins text with commas per language. It does not combine languages into a translation or translate text. Review the staged values before saving. This is different from ordinary Text's semicolon-separated merge.

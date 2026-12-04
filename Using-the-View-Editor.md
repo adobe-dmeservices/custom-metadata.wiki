@@ -28,7 +28,7 @@ _Note: some common metadata properties have specific pre-defined values or forma
 
  ![Managing Field details](https://github.com/adobe-dmeservices/custom-metadata/assets/2659225/be5dde79-36a3-404f-9011-7cf6feeffa37)
 
-- On the **Basic** tab, you must enter the following properties for each Field:
+- On the **Basic** tab, ordinary XMP metadata fields use the following properties. Specialized fields (Quicktime, Office, AEM AI, Image Regions), informational fields, and layout fields have different requirements; use their controls rather than inventing XMP mappings. See the [canonical catalog](Field-Types-and-Compatibility).
 
 	- **Field Type** Choose from one of the options described below
 	- **Display Name** The name of the Field you want to display in the View when a user selects a file
@@ -71,7 +71,7 @@ Here are some helpful tips for identifying common metadata namespace details usi
 You can also configure **Dropdown and Multi-Dropdown** menus with a filter to reduce the options based on the value in another Field. This is very helpful in reducing errors in data entry when one choice affects another. [Learn more about Dropdowns and Multi-Dropdowns](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataDropdown)
 
 #### Radio Groups ####
-**Radio Group** Fields allow users to select one of several predefined values using a Radio Button. These can be arranged horizontally or vertically. [Learn more about Radio Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataRadioGroup)
+**Radio Group** Fields allow users to select one of several predefined values using a Radio Button. These can be arranged horizontally or vertically. [Learn more about Radio Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataRadioGroups)
 
 #### Switch and Switch Group Fields ####
 **Switch** Fields allow users to select one of two predefined values using a switch. The user clicks the switch to enable it and again to disable it. Switch Groups can have multiple values, and you can set the display orientation of the Switch Group to horzontal or vertical. [Learn more about Switches and Switch Groups](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataSwitch)
@@ -80,7 +80,7 @@ You can also configure **Dropdown and Multi-Dropdown** menus with a filter to re
 **Text** Fields provide a single free-form text entry for a property. **Multiple Text** Fields allow users to create multiple free-form text entries for a single property that will be stored in an array. Any text can be included. Text Fields can display as a single line or multi line Field. For multi line, enable the **Multi Line** option in the Advanced tab. [Learn more about Text and Multi-Text Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataText)
 
 **Language Alternatives are supported.** To use Language Alternatives, enable **Language Alternative** in the Advanced Tab.\
-*Note: Multiple Text fields do not yet support Language Alternatives* [Learn more about Language Alternatives](https://github.com/adobe-dmeservices/custom-metadata/wiki/Language-Alternative-Support)
+Text-family language alternatives include supported multiple-value handling. Eligible single-value non-text controls can instead use **Store as Lang-Alt (default only)**; this does not add a locale accordion. [Learn more about Language Alternatives](https://github.com/adobe-dmeservices/custom-metadata/wiki/Language-Alternative-Support)
 
 #### Section and Subsection Dividers ####
 **Section and Subsection Dividers** are used to separate metadata into logical blocks in your form. Dividers only require a Display Name, which will be used as the divider message. 
@@ -93,3 +93,15 @@ You can also configure **Dropdown and Multi-Dropdown** menus with a filter to re
 
 #### URL Fields ####
 **URL** Fields provide a single free-form text entry for a property. The form will attempt to validate that entered value is formatted properly as a URL, and if so, the LinkOut icon will activate. When the user clicks on the icon, the default browser will navigate to the URL. [Learn more about URL Fields](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataURL)
+
+#### Current Template Path and repairs
+
+**Current Template Path** is clickable in 2.0.31. A local View opens its containing folder in Finder/File Explorer, including supported network-share paths; a remote View opens its JSON URL in the browser.
+
+The editor adds missing field IDs and lists the repaired fields. This marks the View changed: **Save** to keep the repairs. Duplicate IDs and malformed definitions still need correction. See [recovery choices](Troubleshooting-Views).
+
+#### Pasting option tables
+
+Copy a rectangular cell range from a spreadsheet and paste it into an Options table starting at the desired cell. The range fills corresponding rows and columns; ordinary single-cell paste is unchanged. Checkbox/Switch option tables retain their one-row constraint. Linked Dropdown mappings add property columns; see [Dropdown options](MetadataDropdown).
+
+For the full field set and hand-authored settings, use [Field Types and Compatibility](Field-Types-and-Compatibility) and [Advanced Configuration](Advanced-Configuration), rather than treating the short descriptions above as an exhaustive list. See the [screenshot checklist](Documentation-Screenshot-Checklist) for reported publications, outstanding validation, and additional capture requests.

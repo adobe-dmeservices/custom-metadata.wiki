@@ -13,10 +13,12 @@ Number columns in a Table support the same [EXIF rational format, decimal places
 
 Each field requires a Display Name, which will appear in the user interface to identify the field.
 
-Tables are stored as arrays. Tables support structured (Sequence) or unstructured (Bag) arrays.
+Tables are stored as independent property arrays. Tables support ordered (Sequence) or unordered (Bag) arrays; these terms do not mean structured or unstructured metadata. Sequence is the default and is preferable when row order matters.
 	
 You can optionally set a Custom Tool Tip that will appear when a user hovers over the name of this property in your View.
 
 You can optionally limit the number of rows in your table. If you enter a limit here, then the table will not allow more than the specified number of rows. This can be useful when combined with Row Headers.
 
 You can optionally include Row Legends. These will appear on the left hand side of their corresponsing rows, and they will appear in the order you enter them here. If you allow more rows in the Table than there are Row Legends, you may have rows at the bottom with no Legends.
+
+See [the `columns.fields` schema and row controls](Advanced-Configuration-Compound). Tables are not supported in Lightroom Classic.

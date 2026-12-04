@@ -4,24 +4,15 @@
 The Custom Metadata Panel provides Enterprises and individuals with a way to focus their attention on critical metadata in one panel.
 
 The panel is completely customizable and helps end users and DAM managers tune their metadata view for maximum accuracy and efficiency. With many form field types and available metadata presets, it expands the metadata capabilities of Creative Cloud Desktop applications without using XML or special coding.
-Form fields include:
-* Text and Multiple Text
-* Language Alternatives for Text Fields
-* Numbers and Multiple Numbers
-* Tags (like Keywords)
-* Dropdown
-* Multi-select Dropdown
-* Date and Multi-Date
-* Checkbox and Checkbox Group
-* Switch and Switch Group
-* Radio Buttons
-* URL fields that link to external web sites
-* Complex structures
-* AEM Tags (special case just for Adobe Experience Manager)
+The [Field Types and Compatibility](Field-Types-and-Compatibility) catalog is the single reference for the available controls, including Hierarchical Tags, Image Regions, Quicktime Metadata, Office Document Metadata, AEM AI suggestions, Tables, Calculation, Hidden synchronization, and informational fields.
 
-Other features include a read-only entries, section dividers, a built-in form editor, form definition file import and export, and the ability to use a URL as the location for the form. This last feature is ideal for Enterprise or group applications, where a DAM Manager posts the form to a common location and all users get the latest and greatest.
+A **View** is a form; a **field** is a control; a **property** is stored metadata. A View does not make an unsupported or read-only property writable. This guide covers [2.0.31](https://github.com/adobe-dmeservices/custom-metadata/releases/tag/2.0.31); use the separate [Lightroom Classic guide](Custom-Metadata-Panel-in-Lightroom-Classic) for that host.
+
+Other features include read-only entries, synchronization, section dividers, a built-in form editor, definition import/export, selective [Presets](Metadata-Presets), and URL-based Views for shared configuration.
 
 See the Table of Contents for help with using and configuring the panel.
+
+Configure forms with the [View Editor](Using-the-View-Editor) and [Tab Manager](Using-the-Tab-Manager), adjust [Preferences](Preferences-and-Display), and use [View recovery](Troubleshooting-Views) if a definition cannot load. For exact JSON properties, see [Advanced Configuration](Advanced-Configuration). Existing screenshots remain useful; the [screenshot checklist](Documentation-Screenshot-Checklist) records reviewed public assets, their remaining composition/privacy caveats, and pending additional/replacement captures.
 
 Exchange link to panel: [https://exchange.adobe.com/creativecloud.details.103752.html](https://exchange.adobe.com/creativecloud.details.103752.html)
 

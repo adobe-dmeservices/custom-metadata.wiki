@@ -1,6 +1,8 @@
 #### Dropdown Fields ####
 **Dropdown** fields allow users to select one value from a menu. Dropdown fields require an array of options, which you configure in the **Options** tab. 
 
+For exact key types, defaults, and compatibility, see [choices and vocabularies](Advanced-Configuration-Choices).
+
 Options can be a simple array of text values or an array of objects that specify the label and value separately. The menu will display the labels when available and will write the corresponding value to XMP. In this example, the menu will display "dog," "cat," and "bird."
 
 ```javascript
@@ -51,6 +53,12 @@ For example, if you had a Dropdown field called *Pet Type* with values "dog", "c
 ]
 ```
 You can also enable **Auto select when filtered**. This will automatically select one option when the filtered options reduce to only one choice. This can help with data entry, especially when there are dependent Fields.
+
+#### Set multiple values with one Label
+
+Dropdown and Multi-Dropdown can map an option to additional XMP properties. Enable **Set multiple values with one Label**, add linked-property columns in the Options table, and supply the value for each Label. For example, a fictional rights package can fill a rights statement and its web URL together.
+
+Linked properties need not have their own visible field. Review all affected destinations before saving; clearing the selection can clear linked values too. This differs from Multi-Dropdown **Selection Groups**, which select additional menu values, and from **Sync to another field**. See [the `linkedValues` / `valueTargets` schema](Advanced-Configuration-Choices). Do not assume the mapping runs in Lightroom Classic.
 
 #### Multi-Dropdown Fields ####
 **Multi-Dropdown** fields allow users to select multiple value from a menu. It has all of the same configuration options as a **Dropdown**, with two additional configuration options.

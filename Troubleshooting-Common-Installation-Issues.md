@@ -1,4 +1,9 @@
 ### **Troubleshooting Common Installation Issues**
+
+For 2.0.31, verify the [minimum CEP host versions](Adding-the-Custom-Metadata-Panel-to-your-Application) and your installed extension version first. The older alternative-install screenshots below are retained as historical guidance; the current marketplace/extension-manager flow has not been confirmed in this update. Follow current vendor instructions and your organization's deployment policy.
+
+For malformed or unavailable View definitions, use [View recovery and repair](Troubleshooting-Views), not extension reinstallation. Lightroom's separate plug-in/helper installation needs its own confirmed deployment procedure; do not treat a CEP ZXP as proof of Lightroom installation.
+
 ***Enterprise Admins can now include this and other free extensions when they create Managed Packages in the Admin Console. [Read the Help Documentation here.](https://helpx.adobe.com/enterprise/using/create-nul-packages.ug.html#Managedpackages)*** Search for Custom Metadata Panel during step 7 in those instructions to include it and other Extensions in your Managed Package.
 
 1.	If you have already installed the extension but the Custom Metadata Panel options are not available, please **quit Adobe Bridge** and then navigate to https://exchange.adobe.com/creativecloud.details.103752.custom-metadata-panel-for-bridge.html and click **Download / Install another way**. 

@@ -4,7 +4,7 @@ When you make a new Tab with a local View, you must create a new one or choose f
 
  ![Managing Field details](https://github.com/adobe-dmeservices/custom-metadata/raw/master/Images_CEP_%20Adobe%20Bridge%20User%20Guide/load-example-views.png)
 
-Once you select an example, the View Editor will display the new View. You can use it as is; you can rearrange, add or delete properties; or you can copy Properties from it for use in other Views. See [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki//Using-the-View-Editor) for more details on how to manipulate Properties in Views.
+Once you select an example, the View Editor will display the new View. You can use it as is; you can rearrange, add or delete properties; or you can copy Properties from it for use in other Views. See [Using the View Editor](https://github.com/adobe-dmeservices/custom-metadata/wiki/Using-the-View-Editor) for more details on how to manipulate Properties in Views.
 
 Standards-based examples include:
 - [IPTC](https://iptc.org)

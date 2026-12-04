@@ -11,7 +11,7 @@ Metadata Views can be organized into **Tabs**. Each tab has a corresponding **Vi
 
 4. If you choose **Local**, you can then either import an existing JSON via drag and drop or by clicking on the drop area, or you can create a new one. To create a new View, click **Create New**. This will open the View Editor. When you are finished creating a new View, Save the View and close the window.
 
-5. If you choose **Network**, enter a URL that resolves to a View JSON file. You may need to provide access credentials, based on your server settings. We recommend that View JSON be publicly available to your users to avoid any access issues. Using URL-based View definition makes it easy for an administrator to centrally manage a View for a workgroup. When the administrator updates the View, everyone in the workgroup gets the updated View when they next launch their Creative Cloud applications.
+5. If you choose **Network**, enter a URL that resolves directly to an accessible View JSON file, not a web page containing a JSON preview. Use your organization's approved hosting/access policy; do not embed credentials in the View or URL. A URL-based View lets an administrator manage a workgroup definition centrally; updates are picked up on a subsequent load.
 	
 	***Important note:** URL-based Views may not be editied directly using the View Editor. It is possible to save the JSON locally, and then edit it.*
 
@@ -22,3 +22,11 @@ Metadata Views can be organized into **Tabs**. Each tab has a corresponding **Vi
 8. When you are done adding, editing, reordering or deleting Tabs, click **Save**. This will close the Tab Manager. You will need to click **Done**.
 
 _NOTE: The three default Tabs' Views cannot be edited. You can reorder them. delete them, copy fields from them, or export the JSON files. These are included in the built-in Tabs/Views, so you can always recreate them._
+
+### Remote Views and shared configuration
+
+**Network** means an HTTP(S) JSON URL. A filesystem network share uses **Local** with its filesystem path. **Current Template Path** in the View Editor opens the local containing folder or the remote JSON URL.
+
+Lightroom Classic 2.0.31 loads remote Views in the background on each load, without caching or silently substituting another View after an error. Add/edit Tabs in CEP; use Lightroom's Plugin Manager to inspect **Active template** and **Settings file**, and **Choose Template...** where available. See [Lightroom Classic](Custom-Metadata-Panel-in-Lightroom-Classic).
+
+If a View cannot load, use [guided recovery](Troubleshooting-Views). Continuing without broken fields does not repair its JSON. See [Tab/settings JSON](Advanced-Configuration-Tabs-and-Presets) for exact location keys and path tokens.

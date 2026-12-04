@@ -2,6 +2,8 @@
 
 The **Search** field lets you search for files in Bridge whose metadata matches one or more conditions. Results are presented as a Bridge collection, which you can then work with like any other set of files.
 
+The primary integrated entry is Bridge's **Filter by metadata** button. It uses searchable properties from configured accepted Views, with View-origin labels to disambiguate repeated display names. A configured Search field is a separate way to expose the search UI; it is not required to use the integrated filter.
+
 > **Note:** The Search field is only functional in Adobe Bridge. In other host applications, it will appear but the search cannot be executed.
 
 ---

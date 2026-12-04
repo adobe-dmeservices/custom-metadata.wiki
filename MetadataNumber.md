@@ -58,11 +58,15 @@ Examples:
 
 #### Number Columns in Tables
 
-Number columns inside a Table field support the same rational, decimal places, and unit options described above. See [Tables](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataTables) for more on configuring table columns.
+Number columns inside a Table field support the same rational, decimal places, and unit options described above. See [Tables](https://github.com/adobe-dmeservices/custom-metadata/wiki/MetadataTable) for more on configuring table columns.
 
 ---
 
 #### Supported Applications
+
+Standalone CEP fields offer **Allow decimal digits**, minimum/maximum values, increment, and leading-zero entry where available. Integer entry is the default; rational conversion and leading-zero mode have distinct validation behavior. Use the editor to avoid incompatible combinations. See [exact numeric JSON options](Advanced-Configuration-Fields).
+
+The table below indicates field availability, not identical formatting support for every host/file combination. Lightroom Classic's numeric formatting support is partial; Tables are not available there.
 
 | Application | Supported |
 |---|---|
